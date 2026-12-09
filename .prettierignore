@@ -1,0 +1,10 @@
+.next
+.next-test
+node_modules
+reports
+public
+assets-source
+src/generated
+package-lock.json
+content
+*.md

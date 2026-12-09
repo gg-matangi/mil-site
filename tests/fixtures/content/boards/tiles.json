@@ -1,0 +1,5 @@
+{
+  "tiles": [
+    { "id": "market:agrochemicals", "kind": "market", "href": "/industry/agrochemicals/", "symbol": "Ag", "number": 1, "title": "Agro Chemicals", "description": "Emulsifiers, wetting agents, adjuvants, ready-to-use surfactants", "hue": "green" }
+  ]
+}

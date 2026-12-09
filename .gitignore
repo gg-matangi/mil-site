@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# Next.js build output (production and test-only build)
+.next/
+.next-test/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# environment (never commit secrets; .env.example is the template)
+.env
+.env.*
+!.env.example
+
+# Vercel CLI link data (the project is connected in the Vercel dashboard, not from this machine)
+.vercel/
+
+# local data and imports
+.data/
+content-import/*.xml
+
+# test and QA output that is regenerated
+test-results/
+playwright-report/
+.lighthouseci/
+reports/lighthouse/*.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
