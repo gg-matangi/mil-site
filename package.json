@@ -30,7 +30,10 @@
     "assets": "node scripts/copy-audit-assets.mjs && node scripts/optimize-images.mjs && node scripts/clean-icons.mjs && node scripts/build-og-image.mjs",
     "character:placeholder": "node scripts/build-placeholder-character.mjs",
     "import:blog": "node scripts/import-wordpress-posts.mjs content-import/wordpress-export.xml",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "check:claims": "node scripts/check-forbidden-claims.mjs",
+    "tiles": "node scripts/build-tiles.mjs",
+    "import:content": "node scripts/import-audit-content.mjs"
   },
   "dependencies": {
     "@mdx-js/mdx": "3.1.1",
