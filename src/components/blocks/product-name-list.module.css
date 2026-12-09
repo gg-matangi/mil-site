@@ -1,0 +1,29 @@
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 1;
+  column-gap: var(--space-6);
+  font-family: var(--font-mono);
+  font-size: var(--text-small-size);
+  line-height: 1.5;
+}
+
+.list li {
+  break-inside: avoid;
+  padding-block: var(--space-1);
+  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 480px) {
+  .list {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .list {
+    columns: 3;
+  }
+}

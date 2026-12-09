@@ -1,10 +1,1318 @@
 {
+  "about/continual-improvement1": {
+    "width": 500,
+    "height": 500,
+    "alt": "Continual Improvement",
+    "fallback": {
+      "src": "/images/about/continual-improvement1-500.jpg",
+      "width": 500
+    },
+    "avif": [
+      {
+        "src": "/images/about/continual-improvement1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/about/continual-improvement1-500.avif",
+        "width": 500
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/about/continual-improvement1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/about/continual-improvement1-500.webp",
+        "width": 500
+      }
+    ],
+    "sourceWidth": 500
+  },
+  "about/customer-focus": {
+    "width": 500,
+    "height": 500,
+    "alt": "Customer Focus",
+    "fallback": {
+      "src": "/images/about/customer-focus-500.jpg",
+      "width": 500
+    },
+    "avif": [
+      {
+        "src": "/images/about/customer-focus-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/about/customer-focus-500.avif",
+        "width": 500
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/about/customer-focus-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/about/customer-focus-500.webp",
+        "width": 500
+      }
+    ],
+    "sourceWidth": 500
+  },
+  "about/integrity-1": {
+    "width": 500,
+    "height": 500,
+    "alt": "Integrity",
+    "fallback": {
+      "src": "/images/about/integrity-1-500.jpg",
+      "width": 500
+    },
+    "avif": [
+      {
+        "src": "/images/about/integrity-1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/about/integrity-1-500.avif",
+        "width": 500
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/about/integrity-1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/about/integrity-1-500.webp",
+        "width": 500
+      }
+    ],
+    "sourceWidth": 500
+  },
+  "about/protecting-our-planet": {
+    "width": 500,
+    "height": 500,
+    "alt": "Protecting Our Planet",
+    "fallback": {
+      "src": "/images/about/protecting-our-planet-500.jpg",
+      "width": 500
+    },
+    "avif": [
+      {
+        "src": "/images/about/protecting-our-planet-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/about/protecting-our-planet-500.avif",
+        "width": 500
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/about/protecting-our-planet-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/about/protecting-our-planet-500.webp",
+        "width": 500
+      }
+    ],
+    "sourceWidth": 500
+  },
+  "about/safety-wellness1": {
+    "width": 500,
+    "height": 500,
+    "alt": "Safety Wellness",
+    "fallback": {
+      "src": "/images/about/safety-wellness1-500.jpg",
+      "width": 500
+    },
+    "avif": [
+      {
+        "src": "/images/about/safety-wellness1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/about/safety-wellness1-500.avif",
+        "width": 500
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/about/safety-wellness1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/about/safety-wellness1-500.webp",
+        "width": 500
+      }
+    ],
+    "sourceWidth": 500
+  },
+  "blog/benefits-of-using-wetting-agents-in-pesticide-applications": {
+    "width": 1170,
+    "height": 500,
+    "alt": "",
+    "fallback": {
+      "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-1170.png",
+      "width": 1170
+    },
+    "avif": [
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-1170.avif",
+        "width": 1170
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/blog/benefits-of-using-wetting-agents-in-pesticide-applications-1170.webp",
+        "width": 1170
+      }
+    ],
+    "sourceWidth": 1170
+  },
   "brand/matangi-logo": {
     "width": 474,
     "height": 94,
     "alt": "Matangi Industries",
-    "fallback": { "src": "/images/brand/matangi-logo.png", "width": 474 },
-    "avif": [],
-    "webp": []
+    "fallback": {
+      "src": "/images/brand/matangi-logo-474.png",
+      "width": 474
+    },
+    "avif": [
+      {
+        "src": "/images/brand/matangi-logo-474.avif",
+        "width": 474
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/brand/matangi-logo-474.webp",
+        "width": 474
+      }
+    ],
+    "sourceWidth": 474
+  },
+  "capability/matangi-infrastructure": {
+    "width": 1600,
+    "height": 897,
+    "alt": "",
+    "fallback": {
+      "src": "/images/capability/matangi-infrastructure-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/capability/matangi-infrastructure-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-1600.avif",
+        "width": 1600
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/capability/matangi-infrastructure-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/capability/matangi-infrastructure-1600.webp",
+        "width": 1600
+      }
+    ],
+    "sourceWidth": 5000
+  },
+  "custom-synthesis/process-flow": {
+    "width": 810,
+    "height": 527,
+    "alt": "Process flow",
+    "fallback": {
+      "src": "/images/custom-synthesis/process-flow-810.png",
+      "width": 810
+    },
+    "avif": [
+      {
+        "src": "/images/custom-synthesis/process-flow-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/custom-synthesis/process-flow-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/custom-synthesis/process-flow-810.avif",
+        "width": 810
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/custom-synthesis/process-flow-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/custom-synthesis/process-flow-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/custom-synthesis/process-flow-810.webp",
+        "width": 810
+      }
+    ],
+    "sourceWidth": 810
+  },
+  "environment/gallery1": {
+    "width": 264,
+    "height": 158,
+    "alt": "",
+    "fallback": {
+      "src": "/images/environment/gallery1-264.jpg",
+      "width": 264
+    },
+    "avif": [
+      {
+        "src": "/images/environment/gallery1-264.avif",
+        "width": 264
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/environment/gallery1-264.webp",
+        "width": 264
+      }
+    ],
+    "sourceWidth": 264
+  },
+  "environment/gallery2": {
+    "width": 264,
+    "height": 158,
+    "alt": "",
+    "fallback": {
+      "src": "/images/environment/gallery2-264.jpg",
+      "width": 264
+    },
+    "avif": [
+      {
+        "src": "/images/environment/gallery2-264.avif",
+        "width": 264
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/environment/gallery2-264.webp",
+        "width": 264
+      }
+    ],
+    "sourceWidth": 264
+  },
+  "environment/gallery3": {
+    "width": 264,
+    "height": 158,
+    "alt": "",
+    "fallback": {
+      "src": "/images/environment/gallery3-264.jpg",
+      "width": 264
+    },
+    "avif": [
+      {
+        "src": "/images/environment/gallery3-264.avif",
+        "width": 264
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/environment/gallery3-264.webp",
+        "width": 264
+      }
+    ],
+    "sourceWidth": 264
+  },
+  "environment/gallery4": {
+    "width": 264,
+    "height": 158,
+    "alt": "",
+    "fallback": {
+      "src": "/images/environment/gallery4-264.jpg",
+      "width": 264
+    },
+    "avif": [
+      {
+        "src": "/images/environment/gallery4-264.avif",
+        "width": 264
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/environment/gallery4-264.webp",
+        "width": 264
+      }
+    ],
+    "sourceWidth": 264
+  },
+  "home/img01-1-1": {
+    "width": 567,
+    "height": 400,
+    "alt": "",
+    "fallback": {
+      "src": "/images/home/img01-1-1-567.jpg",
+      "width": 567
+    },
+    "avif": [
+      {
+        "src": "/images/home/img01-1-1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/home/img01-1-1-567.avif",
+        "width": 567
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/home/img01-1-1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/home/img01-1-1-567.webp",
+        "width": 567
+      }
+    ],
+    "sourceWidth": 567
+  },
+  "home/img03-1-1": {
+    "width": 284,
+    "height": 270,
+    "alt": "",
+    "fallback": {
+      "src": "/images/home/img03-1-1-284.jpg",
+      "width": 284
+    },
+    "avif": [
+      {
+        "src": "/images/home/img03-1-1-284.avif",
+        "width": 284
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/home/img03-1-1-284.webp",
+        "width": 284
+      }
+    ],
+    "sourceWidth": 284
+  },
+  "home/img04-1-1": {
+    "width": 284,
+    "height": 270,
+    "alt": "",
+    "fallback": {
+      "src": "/images/home/img04-1-1-284.jpg",
+      "width": 284
+    },
+    "avif": [
+      {
+        "src": "/images/home/img04-1-1-284.avif",
+        "width": 284
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/home/img04-1-1-284.webp",
+        "width": 284
+      }
+    ],
+    "sourceWidth": 284
+  },
+  "home/our-team-1-1": {
+    "width": 569,
+    "height": 270,
+    "alt": "",
+    "fallback": {
+      "src": "/images/home/our-team-1-1-569.jpg",
+      "width": 569
+    },
+    "avif": [
+      {
+        "src": "/images/home/our-team-1-1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/home/our-team-1-1-569.avif",
+        "width": 569
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/home/our-team-1-1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/home/our-team-1-1-569.webp",
+        "width": 569
+      }
+    ],
+    "sourceWidth": 569
+  },
+  "markets/agrochemicals": {
+    "width": 851,
+    "height": 454,
+    "alt": "Agro Chemicals",
+    "fallback": {
+      "src": "/images/markets/agrochemicals-851.jpg",
+      "width": 851
+    },
+    "avif": [
+      {
+        "src": "/images/markets/agrochemicals-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/agrochemicals-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/agrochemicals-851.avif",
+        "width": 851
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/agrochemicals-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/agrochemicals-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/agrochemicals-851.webp",
+        "width": 851
+      }
+    ],
+    "sourceWidth": 851
+  },
+  "markets/food-additives": {
+    "width": 851,
+    "height": 455,
+    "alt": "Food Additives",
+    "fallback": {
+      "src": "/images/markets/food-additives-851.jpg",
+      "width": 851
+    },
+    "avif": [
+      {
+        "src": "/images/markets/food-additives-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/food-additives-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/food-additives-851.avif",
+        "width": 851
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/food-additives-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/food-additives-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/food-additives-851.webp",
+        "width": 851
+      }
+    ],
+    "sourceWidth": 851
+  },
+  "markets/industrial-care": {
+    "width": 851,
+    "height": 454,
+    "alt": "Industrial Care",
+    "fallback": {
+      "src": "/images/markets/industrial-care-851.jpg",
+      "width": 851
+    },
+    "avif": [
+      {
+        "src": "/images/markets/industrial-care-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/industrial-care-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/industrial-care-851.avif",
+        "width": 851
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/industrial-care-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/industrial-care-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/industrial-care-851.webp",
+        "width": 851
+      }
+    ],
+    "sourceWidth": 851
+  },
+  "markets/lube-additives": {
+    "width": 800,
+    "height": 533,
+    "alt": "Lube Additives",
+    "fallback": {
+      "src": "/images/markets/lube-additives-800.jpg",
+      "width": 800
+    },
+    "avif": [
+      {
+        "src": "/images/markets/lube-additives-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/lube-additives-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/lube-additives-800.avif",
+        "width": 800
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/lube-additives-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/lube-additives-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/lube-additives-800.webp",
+        "width": 800
+      }
+    ],
+    "sourceWidth": 800
+  },
+  "markets/oil-and-gas": {
+    "width": 800,
+    "height": 533,
+    "alt": "Oil and Gas",
+    "fallback": {
+      "src": "/images/markets/oil-and-gas-800.jpg",
+      "width": 800
+    },
+    "avif": [
+      {
+        "src": "/images/markets/oil-and-gas-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/oil-and-gas-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/oil-and-gas-800.avif",
+        "width": 800
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/oil-and-gas-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/oil-and-gas-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/oil-and-gas-800.webp",
+        "width": 800
+      }
+    ],
+    "sourceWidth": 800
+  },
+  "markets/paints-and-pigments": {
+    "width": 754,
+    "height": 533,
+    "alt": "Paints and Pigments",
+    "fallback": {
+      "src": "/images/markets/paints-and-pigments-754.jpg",
+      "width": 754
+    },
+    "avif": [
+      {
+        "src": "/images/markets/paints-and-pigments-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/paints-and-pigments-754.avif",
+        "width": 754
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/paints-and-pigments-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/paints-and-pigments-754.webp",
+        "width": 754
+      }
+    ],
+    "sourceWidth": 754
+  },
+  "markets/personal-and-home-care": {
+    "width": 800,
+    "height": 517,
+    "alt": "Personal and Home Care",
+    "fallback": {
+      "src": "/images/markets/personal-and-home-care-800.jpg",
+      "width": 800
+    },
+    "avif": [
+      {
+        "src": "/images/markets/personal-and-home-care-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/personal-and-home-care-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/personal-and-home-care-800.avif",
+        "width": 800
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/personal-and-home-care-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/personal-and-home-care-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/personal-and-home-care-800.webp",
+        "width": 800
+      }
+    ],
+    "sourceWidth": 800
+  },
+  "markets/textile": {
+    "width": 798,
+    "height": 533,
+    "alt": "Textile",
+    "fallback": {
+      "src": "/images/markets/textile-798.jpg",
+      "width": 798
+    },
+    "avif": [
+      {
+        "src": "/images/markets/textile-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/textile-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/textile-798.avif",
+        "width": 798
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/markets/textile-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/markets/textile-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/markets/textile-798.webp",
+        "width": 798
+      }
+    ],
+    "sourceWidth": 798
+  },
+  "research-and-development/abbe-refractometer": {
+    "width": 720,
+    "height": 1280,
+    "alt": "Abbe Refractometer",
+    "fallback": {
+      "src": "/images/research-and-development/abbe-refractometer-720.jpg",
+      "width": 720
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/abbe-refractometer-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/abbe-refractometer-720.avif",
+        "width": 720
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/abbe-refractometer-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/abbe-refractometer-720.webp",
+        "width": 720
+      }
+    ],
+    "sourceWidth": 720
+  },
+  "research-and-development/cod-incubator": {
+    "width": 720,
+    "height": 1280,
+    "alt": "COD Incubator",
+    "fallback": {
+      "src": "/images/research-and-development/cod-incubator-720.jpg",
+      "width": 720
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/cod-incubator-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/cod-incubator-720.avif",
+        "width": 720
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/cod-incubator-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/cod-incubator-720.webp",
+        "width": 720
+      }
+    ],
+    "sourceWidth": 720
+  },
+  "research-and-development/gas-chromatograph-gc-03": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Gas Chromatograph GC 03",
+    "fallback": {
+      "src": "/images/research-and-development/gas-chromatograph-gc-03-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gas-chromatograph-gc-03-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/gc-headspace-sampler-1": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Gas Chromatograph Headspace Sampler GCHS 02",
+    "fallback": {
+      "src": "/images/research-and-development/gc-headspace-sampler-1-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-1-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/gc-headspace-sampler-2": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Gas Chromatograph Headspace Sampler GCHS 01",
+    "fallback": {
+      "src": "/images/research-and-development/gc-headspace-sampler-2-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/gc-headspace-sampler-2-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/hplc-system": {
+    "width": 720,
+    "height": 1280,
+    "alt": "HPLC System",
+    "fallback": {
+      "src": "/images/research-and-development/hplc-system-720.jpg",
+      "width": 720
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/hplc-system-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/hplc-system-720.avif",
+        "width": 720
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/hplc-system-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/hplc-system-720.webp",
+        "width": 720
+      }
+    ],
+    "sourceWidth": 720
+  },
+  "research-and-development/karl-fischer-titrator": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Karl Fischer Titrator",
+    "fallback": {
+      "src": "/images/research-and-development/karl-fischer-titrator-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/karl-fischer-titrator-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/matangi-rd-banner": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "",
+    "fallback": {
+      "src": "/images/research-and-development/matangi-rd-banner-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-1600.avif",
+        "width": 1600
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/matangi-rd-banner-1600.webp",
+        "width": 1600
+      }
+    ],
+    "sourceWidth": 6000
+  },
+  "research-and-development/ph-meter": {
+    "width": 720,
+    "height": 1280,
+    "alt": "pH Meter",
+    "fallback": {
+      "src": "/images/research-and-development/ph-meter-720.jpg",
+      "width": 720
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/ph-meter-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/ph-meter-720.avif",
+        "width": 720
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/ph-meter-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/ph-meter-720.webp",
+        "width": 720
+      }
+    ],
+    "sourceWidth": 720
+  },
+  "research-and-development/rd-center": {
+    "width": 1600,
+    "height": 1060,
+    "alt": "",
+    "fallback": {
+      "src": "/images/research-and-development/rd-center-1200.png",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/rd-center-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/rd-center-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/rd-center-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/rd-center-1600.avif",
+        "width": 1600
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/rd-center-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/rd-center-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/rd-center-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/rd-center-1600.webp",
+        "width": 1600
+      }
+    ],
+    "sourceWidth": 1618
+  },
+  "research-and-development/tintometer-spectrocolorimeter": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Tintometer Spectrocolorimeter",
+    "fallback": {
+      "src": "/images/research-and-development/tintometer-spectrocolorimeter-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/tintometer-spectrocolorimeter-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/ultrasonicator-bath": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Ultrasonicator Bath",
+    "fallback": {
+      "src": "/images/research-and-development/ultrasonicator-bath-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/ultrasonicator-bath-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
+  },
+  "research-and-development/water-bath": {
+    "width": 1280,
+    "height": 720,
+    "alt": "Water Bath",
+    "fallback": {
+      "src": "/images/research-and-development/water-bath-1200.jpg",
+      "width": 1200
+    },
+    "avif": [
+      {
+        "src": "/images/research-and-development/water-bath-480.avif",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/water-bath-768.avif",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/water-bath-1200.avif",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/water-bath-1280.avif",
+        "width": 1280
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/research-and-development/water-bath-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/research-and-development/water-bath-768.webp",
+        "width": 768
+      },
+      {
+        "src": "/images/research-and-development/water-bath-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/research-and-development/water-bath-1280.webp",
+        "width": 1280
+      }
+    ],
+    "sourceWidth": 1280
   }
 }

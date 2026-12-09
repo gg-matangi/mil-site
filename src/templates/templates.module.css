@@ -59,3 +59,88 @@
     display: block;
   }
 }
+
+.panels {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.legend {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.anchorSection {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4) + 4px);
+}
+
+.figure {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  max-width: 52rem;
+}
+
+.figure figcaption {
+  color: var(--color-ink-muted);
+  font-size: var(--text-small-size);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  color: var(--color-ink-muted);
+  font-size: var(--text-small-size);
+  font-weight: 500;
+}
+
+.toc {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border: var(--border-hairline) solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  max-width: var(--measure-prose);
+}
+
+.toc ol {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+.cards2 {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .panels,
+  .cards2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.plainList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contactList {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .contactList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

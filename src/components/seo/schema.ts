@@ -1,6 +1,7 @@
 // Structured data builders (plan/10 §2). Only facts found in the audit are used.
 import type { Article, BreadcrumbList, FAQPage, Organization, WebSite, WithContext } from 'schema-dts';
 import type { Company, Contacts } from '@/lib/content-schemas';
+import { getImage } from '@/lib/images';
 import { absoluteUrl, SITE_NAME, SITE_URL } from '@/lib/site-url';
 
 export function organizationSchema(company: Company, contacts: Contacts): WithContext<Organization> {
@@ -21,7 +22,7 @@ export function organizationSchema(company: Company, contacts: Contacts): WithCo
     // Trading name only. The legal name is published after the owner confirms it (D-06).
     name: company.legalName.confirmed && company.legalName.value ? company.legalName.value : company.tradingName,
     url: `${SITE_URL}/`,
-    logo: `${SITE_URL}/images/brand/matangi-logo.png`,
+    logo: `${SITE_URL}${getImage('brand/matangi-logo')?.fallback.src ?? '/og/default.png'}`,
     ...(general ? { email: general.address } : {}),
     ...(salesDomestic ? { telephone: salesDomestic.e164 } : {}),
     ...(company.founded.confirmed ? { foundingDate: String(company.founded.year) } : {}),

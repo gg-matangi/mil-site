@@ -1,0 +1,22 @@
+.quote {
+  margin: 0;
+  padding: var(--space-5) var(--space-6);
+  border-left: var(--border-focus) solid var(--color-brand-gold);
+  background: var(--color-surface);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  max-width: 52rem;
+}
+
+.text {
+  font-size: var(--text-h3-size);
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.cite {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--color-ink-muted);
+  font-size: var(--text-small-size);
+  font-style: normal;
+}

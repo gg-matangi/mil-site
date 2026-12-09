@@ -69,6 +69,8 @@ export const marketSchema = z.strictObject({
   image: z.string().nullable().default(null),
   brochure: z.strictObject({ file: nonEmpty, sizeKb: z.number() }).nullable().default(null),
   applications: z.array(applicationSchema),
+  /** Product names the old market page listed without assigning them to an application. */
+  otherProducts: z.array(nonEmpty).default([]),
   formulationTables: z.array(formulationTableSchema).default([]),
   formulationIntro: z.string().optional(),
   seo: seoSchema,
