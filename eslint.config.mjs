@@ -23,6 +23,9 @@ const config = [
   {
     rules: {
       '@typescript-eslint/no-explicit-any': 'error',
+      // Images are optimised at build time by scripts/optimize-images.mjs and rendered as <picture>
+      // (plan/02 Images row); next/image is not used.
+      '@next/next/no-img-element': 'off',
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
     },
   },

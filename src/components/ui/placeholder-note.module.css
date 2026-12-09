@@ -1,0 +1,19 @@
+.note {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  max-width: var(--measure-prose);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-strong) dashed var(--color-brand-gold-deep);
+  border-radius: var(--radius-md);
+  background: var(--hue-amber-tint);
+  color: var(--hue-amber-ink);
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-line);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  white-space: nowrap;
+}

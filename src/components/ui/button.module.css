@@ -1,0 +1,101 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-5);
+  border: var(--border-hairline) solid transparent;
+  border-radius: var(--radius-md);
+  font-size: var(--text-body-size);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background-color var(--motion-fast) var(--ease-standard),
+    color var(--motion-fast) var(--ease-standard),
+    border-color var(--motion-fast) var(--ease-standard);
+}
+
+.button:hover {
+  text-decoration: none;
+}
+
+.button[aria-disabled='true'],
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.primary {
+  background: var(--color-brand-blue-deep);
+  color: var(--color-paper);
+}
+
+.primary:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+/* Signal fill for the main call to action. Text on signal is ink only (plan/03 §2.1). */
+.cta {
+  background: var(--color-brand-signal);
+  color: var(--color-ink);
+  border-color: var(--color-brand-signal);
+}
+
+.cta:hover,
+.cta:active {
+  background: var(--color-brand-signal-deep);
+  border-color: var(--color-brand-signal-deep);
+  color: var(--color-paper);
+}
+
+.secondary {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border-color: var(--color-border);
+}
+
+.secondary:hover {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+  background: var(--color-surface);
+}
+
+.text {
+  min-height: 44px;
+  padding-inline: 0;
+  background: none;
+  color: var(--color-brand-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.text:hover {
+  color: var(--color-brand-blue-deep);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.small {
+  min-height: 44px;
+  padding-inline: var(--space-4);
+  font-size: var(--text-small-size);
+}
+
+.icon {
+  flex: none;
+  transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+.button:hover .icon {
+  transform: translateX(2px);
+}
+
+@media (forced-colors: active) {
+  .button {
+    border-color: ButtonText;
+  }
+}

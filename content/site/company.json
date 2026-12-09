@@ -1,0 +1,69 @@
+{
+  "tradingName": "Matangi Industries",
+  "legalName": {
+    "value": null,
+    "confirmed": false,
+    "note": "PH-01 / D-06: the old site shows three different legal forms. Nothing is published until the owner confirms the official legal name."
+  },
+  "founded": {
+    "year": 1993,
+    "confirmed": false,
+    "source": "audit/04_business_info/company_profile.md (about + home both say 1993); schema foundingDate waits for D-06"
+  },
+  "founder": "late Mr. Suryakant Jani",
+  "promoter": "Mr. Ruchit Jani",
+  "mission": "Enabling growth by providing quality products and keeping everlasting relations with all stake holders",
+  "values": [],
+  "facts": [
+    {
+      "id": "founded",
+      "value": "1993",
+      "label": "Founded in Ahmedabad",
+      "source": "audit/02_pages/about/content.md; audit/02_pages/home/content.md",
+      "confirmed": true,
+      "note": "Consistent in every audit source. Shown per PH-01 default."
+    },
+    {
+      "id": "units",
+      "value": "3",
+      "label": "Units in Gujarat: two at GIDC Vatva, Ahmedabad and one at Dahej",
+      "source": "audit/04_business_info/contact_and_locations.md (published addresses Unit-1, Unit-2, Unit-3)",
+      "confirmed": true,
+      "note": "Derived from the published unit addresses (PH-01 default). Owner to confirm against the old home page line: 2 manufacturing facilities + 1 R&D facility."
+    },
+    {
+      "id": "countries",
+      "value": "40+",
+      "label": "Countries",
+      "source": "audit/02_pages/home/content.md",
+      "confirmed": false,
+      "note": "PH-01: owner to confirm."
+    },
+    {
+      "id": "employees",
+      "value": "350+",
+      "label": "Employees",
+      "source": "audit/02_pages/home/content.md",
+      "confirmed": false,
+      "note": "PH-01: owner to confirm."
+    },
+    {
+      "id": "product-count",
+      "value": "unconfirmed",
+      "label": "Products (the old site gives three different counts)",
+      "source": "audit/04_business_info/company_profile.md (conflicting claims)",
+      "confirmed": false,
+      "note": "PH-01: hidden. Conflicting figures on home, /product/ and the meta description; value intentionally not stored here."
+    },
+    {
+      "id": "capacity",
+      "value": "unconfirmed",
+      "label": "Installed capacity (the old site gives three different figures)",
+      "source": "audit/04_business_info/company_profile.md (conflicting claims)",
+      "confirmed": false,
+      "note": "PH-01: hidden. Conflicting figures on home, /product/ and /capability/; value intentionally not stored here."
+    }
+  ],
+  "sameAs": [],
+  "source": ["audit/04_business_info/company_profile.md", "audit/02_pages/about/content.md", "audit/02_pages/home/content.md"]
+}

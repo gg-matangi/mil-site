@@ -1,0 +1,39 @@
+/* 4 px strip on the top edge: the eight board hues by default (recalls the old site's colour bar),
+   the active tile's hue while a tile is hovered/focused, the page hue on market/chemistry pages. */
+.strip {
+  position: relative;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--hue-green-deep) 0 12.5%,
+    var(--hue-plum-deep) 12.5% 25%,
+    var(--hue-coral-deep) 25% 37.5%,
+    var(--hue-indigo-deep) 37.5% 50%,
+    var(--hue-amber-deep) 50% 62.5%,
+    var(--hue-teal-deep) 62.5% 75%,
+    var(--hue-slate-deep) 75% 87.5%,
+    var(--hue-cyan-deep) 87.5% 100%
+  );
+}
+
+.strip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  opacity: 0;
+  transition:
+    opacity var(--motion-slow) var(--ease-standard),
+    background-color var(--motion-slow) var(--ease-standard);
+}
+
+:global(html[data-accent-active]) .strip::after,
+:global(html[data-accent-page]) .strip::after {
+  opacity: 1;
+}
+
+@media (forced-colors: active) {
+  .strip {
+    background: CanvasText;
+  }
+}

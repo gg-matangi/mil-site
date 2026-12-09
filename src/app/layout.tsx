@@ -1,14 +1,77 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
+import localFont from 'next/font/local';
 import type { ReactNode } from 'react';
+import { AccentSync } from '@/components/board/accent-sync';
+import { CtaBand } from '@/components/layout/cta-band';
+import { SiteFooter } from '@/components/layout/site-footer';
+import { SiteHeader } from '@/components/layout/site-header';
+import { SkipLink } from '@/components/layout/skip-link';
+import { JsonLd } from '@/components/seo/json-ld';
+import { organizationSchema } from '@/components/seo/schema';
+import { getCompany, getContacts } from '@/lib/content';
+import { SITE_NAME, SITE_URL } from '@/lib/site-url';
+import '@/styles/tokens.css';
+import '@/styles/base.css';
+import '@/styles/utilities.css';
+
+// IBM Plex, self-hosted and unmodified (SIL OFL 1.1, see LICENSES.md). The variable Sans file is
+// preloaded; Mono (tile symbols, numbers) is not. Size-adjusted fallbacks avoid layout shift.
+const ibmPlexSans = localFont({
+  src: '../assets/fonts/ibm-plex-sans-latin-wght-normal.woff2',
+  variable: '--font-plex-sans',
+  weight: '100 700',
+  style: 'normal',
+  display: 'swap',
+  preload: true,
+  fallback: ['system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
+  adjustFontFallback: 'Arial',
+});
+
+const ibmPlexMono = localFont({
+  src: '../assets/fonts/ibm-plex-mono-latin-500-normal.woff2',
+  variable: '--font-plex-mono',
+  weight: '500',
+  style: 'normal',
+  display: 'swap',
+  preload: false,
+  fallback: ['ui-monospace', 'Cascadia Mono', 'Consolas', 'monospace'],
+  adjustFontFallback: false,
+});
 
 export const metadata: Metadata = {
-  title: 'Matangi Industries',
+  metadataBase: new URL(SITE_URL),
+  title: { default: SITE_NAME, template: `%s · ${SITE_NAME}` },
+  applicationName: SITE_NAME,
+  formatDetection: { telephone: false, email: false, address: false },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon-32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/icon-512.png', type: 'image/png', sizes: '512x512' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
+  },
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#FFFFFF',
+  colorScheme: 'light',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" className={`${ibmPlexSans.variable} ${ibmPlexMono.variable}`}>
+      <body>
+        <SkipLink />
+        <SiteHeader />
+        {children}
+        <CtaBand />
+        <SiteFooter />
+        <AccentSync />
+        <JsonLd data={organizationSchema(getCompany(), getContacts())} />
+      </body>
     </html>
   );
 }

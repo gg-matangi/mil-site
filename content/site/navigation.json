@@ -1,0 +1,43 @@
+{
+  "header": {
+    "company": [
+      { "label": "About", "href": "/about/" },
+      { "label": "Research & Development", "href": "/research-and-development/" },
+      { "label": "Capability & Infrastructure", "href": "/capability/" },
+      { "label": "Environment, Health & Safety", "href": "/environment/" },
+      { "label": "Quality & Certifications", "href": "/certificate/" },
+      { "label": "Careers", "href": "/careers/" }
+    ],
+    "direct": [
+      { "label": "Custom Synthesis", "href": "/custom-synthesis/" },
+      { "label": "Insights", "href": "/blog/" }
+    ],
+    "cta": { "label": "Send enquiry", "href": "/contact/" },
+    "compactCta": { "label": "Enquire", "href": "/contact/" }
+  },
+  "footer": {
+    "chemistryFamilies": ["alkoxylates", "phenolic-ethoxylates", "oil-and-polyol-ethoxylates", "esters", "polyglycols-and-copolymers", "anionics-and-phosphates"],
+    "company": [
+      { "label": "About", "href": "/about/" },
+      { "label": "Custom Synthesis", "href": "/custom-synthesis/" },
+      { "label": "Research & Development", "href": "/research-and-development/" },
+      { "label": "Capability & Infrastructure", "href": "/capability/" },
+      { "label": "Environment, Health & Safety", "href": "/environment/" },
+      { "label": "Quality & Certifications", "href": "/certificate/" },
+      { "label": "Careers", "href": "/careers/" },
+      { "label": "Insights", "href": "/blog/" },
+      { "label": "Products overview", "href": "/product/" }
+    ],
+    "legal": [
+      { "label": "Privacy & cookie policy", "href": "/privacy-policy/" },
+      { "label": "Terms of use", "href": "/terms-of-use/" }
+    ]
+  },
+  "hubs": {
+    "markets": { "label": "Markets", "href": "/market-application/" },
+    "chemistries": { "label": "Chemistries", "href": "/chemistries/" },
+    "company": { "label": "Company", "href": "/about/" },
+    "insights": { "label": "Insights", "href": "/blog/" },
+    "contact": { "label": "Contact", "href": "/contact/" }
+  }
+}

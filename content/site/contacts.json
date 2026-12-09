@@ -1,0 +1,56 @@
+{
+  "locations": [
+    {
+      "id": "unit-1",
+      "label": "Unit-1",
+      "addressLines": ["Plot no. 28, Phase-I, GIDC, Vatva", "Ahmedabad – 382445, India"],
+      "mapsQuery": "Matangi Industries, Plot no. 28, Phase-I, GIDC, Vatva, Ahmedabad 382445, India",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postalCode": "382445",
+      "country": "IN"
+    },
+    {
+      "id": "unit-2",
+      "label": "Unit-2",
+      "addressLines": ["Plot no. 5605-5614, Phase-II, GIDC, Vatva", "Ahmedabad – 382445, India"],
+      "mapsQuery": "Matangi Industries, Plot no. 5605-5614, Phase-II, GIDC, Vatva, Ahmedabad 382445, India",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postalCode": "382445",
+      "country": "IN"
+    },
+    {
+      "id": "unit-3",
+      "label": "Unit-3",
+      "addressLines": ["Plot no. D-3/E/69,70,71, Phase-III", "Dahej – 392130, India"],
+      "mapsQuery": "Matangi Industries, Plot no. D-3/E/69,70,71, Phase-III, Dahej 392130, India",
+      "locality": "Dahej",
+      "region": "Gujarat",
+      "postalCode": "392130",
+      "country": "IN"
+    },
+    {
+      "id": "corporate-office",
+      "label": "Corporate Office",
+      "addressLines": ["A-001, Navratna Corporate Park, Ambli-Bopal Road", "Ahmedabad – 380058, India"],
+      "mapsQuery": "Matangi Industries, A-001, Navratna Corporate Park, Ambli-Bopal Road, Ahmedabad 380058, India",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postalCode": "380058",
+      "country": "IN"
+    }
+  ],
+  "phones": [
+    { "id": "sales-domestic", "department": "Sales – Domestic", "e164": "+916357863181", "display": "+91 63578 63181", "group": "department" },
+    { "id": "sales-export", "department": "Sales – Export", "e164": "+919054998291", "display": "+91 90549 98291", "group": "department" },
+    { "id": "engineering-procurement", "department": "Engineering Procurement", "e164": "+918488988064", "display": "+91 84889 88064", "group": "department" },
+    { "id": "raw-material-procurement", "department": "Raw Material Procurement", "e164": "+916357863169", "display": "+91 63578 63169", "group": "department" },
+    { "id": "hr", "department": "HR Department", "e164": "+917940372041", "display": "079-40372041", "group": "hr" }
+  ],
+  "emails": [
+    { "id": "general", "label": "General enquiries", "address": "info@matangiindustries.com" },
+    { "id": "careers", "label": "Careers", "address": "careers@matangiindustries.com" }
+  ],
+  "source": ["audit/04_business_info/contact_and_locations.md", "audit/02_pages/contact/content.md", "audit/02_pages/careers/content.md"]
+}

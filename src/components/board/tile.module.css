@@ -1,0 +1,229 @@
+/* Reaction-board tile (plan/07 §B3-B5). Colours come from the per-tile variables set inline:
+   --tile-tint (default background), --tile-deep (hover = focus background), --tile-ink (title). */
+.tile {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  align-content: start;
+  gap: var(--space-1);
+  height: 100%;
+  min-height: inherit;
+  padding: var(--tile-padding);
+  border: var(--border-hairline) solid color-mix(in srgb, var(--tile-deep) 25%, transparent);
+  border-radius: var(--tile-radius);
+  background-color: var(--tile-tint);
+  color: var(--tile-ink);
+  text-decoration: none;
+  overflow: hidden;
+  isolation: isolate;
+  transition: var(--motion-tile);
+}
+
+/* CSS-only "bond" motif in the corner: two lines and a small atom, 12 % of the deep hue. */
+.tile::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  right: -8px;
+  bottom: -8px;
+  width: 88px;
+  height: 88px;
+  opacity: 0.12;
+  color: var(--tile-deep);
+  background:
+    radial-gradient(circle at 26px 26px, currentColor 0 7px, transparent 7.5px),
+    radial-gradient(circle at 64px 60px, currentColor 0 10px, transparent 10.5px),
+    linear-gradient(42deg, transparent calc(50% - 1px), currentColor calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px));
+  transition: color var(--motion-base) var(--ease-standard);
+  pointer-events: none;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: var(--text-tile-number-size);
+  line-height: var(--text-tile-number-line);
+  font-weight: 500;
+  color: var(--tile-deep);
+  transition: color var(--motion-base) var(--ease-standard);
+}
+
+.symbol {
+  font-family: var(--font-mono);
+  font-size: var(--text-tile-symbol-size);
+  line-height: var(--text-tile-symbol-line);
+  font-weight: 500;
+  color: var(--tile-deep);
+  transition: color var(--motion-base) var(--ease-standard);
+}
+
+.body {
+  display: grid;
+  align-content: end;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--text-body-size);
+  line-height: 1.25;
+  font-weight: 600;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.desc {
+  font-size: var(--text-caption-size);
+  line-height: 1.4;
+  color: var(--color-ink-muted);
+  overflow-wrap: anywhere;
+  transition: color var(--motion-base) var(--ease-standard);
+}
+
+.arrow {
+  position: absolute;
+  top: var(--tile-padding);
+  right: var(--tile-padding);
+  color: var(--tile-deep);
+  transition:
+    transform var(--motion-fast) var(--ease-standard),
+    color var(--motion-base) var(--ease-standard);
+}
+
+.hasNumber .arrow {
+  top: auto;
+  bottom: var(--tile-padding);
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  color: var(--tile-deep);
+  transition: color var(--motion-base) var(--ease-standard);
+}
+
+.icon :global(svg) {
+  width: 28px;
+  height: 28px;
+}
+
+/* Hover and keyboard focus are identical; "active" mirrors the store for touch presses. */
+.tile:hover,
+.tile:focus-visible,
+.tile:active {
+  background-color: var(--tile-deep);
+  border-color: var(--tile-deep);
+  color: var(--color-paper);
+  text-decoration: none;
+}
+
+.tile:hover :is(.number, .symbol, .desc, .arrow, .icon),
+.tile:focus-visible :is(.number, .symbol, .desc, .arrow, .icon),
+.tile:active :is(.number, .symbol, .desc, .arrow, .icon) {
+  color: var(--color-paper);
+}
+
+.tile:hover::after,
+.tile:focus-visible::after,
+.tile:active::after {
+  color: var(--color-paper);
+}
+
+.tile:hover .arrow {
+  transform: translateX(2px);
+}
+
+.tile:active {
+  filter: brightness(0.92);
+}
+
+.tile:focus-visible {
+  outline: var(--border-focus) solid var(--color-focus-ring);
+  outline-offset: var(--border-focus-offset);
+  border-radius: var(--tile-radius);
+}
+
+/* ---- sizes ---------------------------------------------------------------------------------- */
+.featured .title {
+  font-size: var(--text-h3-size);
+  line-height: 1.2;
+}
+
+.featured .desc {
+  font-size: var(--text-small-size);
+  max-width: 44ch;
+}
+
+.large .title {
+  font-size: var(--text-h4-size);
+}
+
+.large .desc {
+  font-size: var(--text-small-size);
+}
+
+.mini {
+  grid-template-rows: none;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  align-content: center;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.mini::after {
+  display: none;
+}
+
+.mini .symbol {
+  min-width: 3ch;
+  font-size: 1.125rem;
+}
+
+.mini .title {
+  font-size: var(--text-small-size);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile:hover .arrow {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .tile,
+  .tile:hover,
+  .tile:focus-visible,
+  .tile:active {
+    background-color: Canvas;
+    color: CanvasText;
+    border-color: CanvasText;
+    forced-color-adjust: auto;
+    filter: none;
+  }
+
+  .tile :is(.number, .symbol, .desc, .arrow, .icon),
+  .tile:hover :is(.number, .symbol, .desc, .arrow, .icon),
+  .tile:focus-visible :is(.number, .symbol, .desc, .arrow, .icon) {
+    color: CanvasText;
+  }
+
+  .tile::after {
+    display: none;
+  }
+
+  .tile:focus-visible {
+    outline-color: Highlight;
+  }
+
+  .tile:hover {
+    border-color: Highlight;
+  }
+}

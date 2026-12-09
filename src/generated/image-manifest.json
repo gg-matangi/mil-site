@@ -1,0 +1,10 @@
+{
+  "brand/matangi-logo": {
+    "width": 474,
+    "height": 94,
+    "alt": "Matangi Industries",
+    "fallback": { "src": "/images/brand/matangi-logo.png", "width": 474 },
+    "avif": [],
+    "webp": []
+  }
+}

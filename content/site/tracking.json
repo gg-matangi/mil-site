@@ -1,0 +1,43 @@
+{
+  "tools": [
+    {
+      "id": "vercel-web-analytics",
+      "name": "Vercel Web Analytics",
+      "provider": "Vercel Inc.",
+      "purpose": "Anonymous page-view statistics. Cookieless: no cookie is set and no visitor is identified, so no consent banner is needed.",
+      "enabled": true,
+      "requiresConsent": false,
+      "envVar": null,
+      "cookies": [],
+      "note": "Loaded only on the production deployment (VERCEL_ENV=production). D-09 default (replaces Cloudflare Web Analytics, see DECISIONS.md)."
+    },
+    {
+      "id": "ga4",
+      "name": "Google Analytics 4",
+      "provider": "Google LLC",
+      "purpose": "Usage statistics. Loaded only after the visitor accepts analytics.",
+      "enabled": false,
+      "requiresConsent": true,
+      "envVar": "NEXT_PUBLIC_GA4_ID",
+      "cookies": [
+        { "name": "_ga", "purpose": "Distinguishes visitors", "duration": "2 years" },
+        { "name": "_ga_<container-id>", "purpose": "Keeps session state", "duration": "2 years" }
+      ],
+      "note": "Off by default (D-09). Becomes active only when NEXT_PUBLIC_GA4_ID is set; the consent banner then appears."
+    },
+    {
+      "id": "linkedin-insight",
+      "name": "LinkedIn Insight Tag",
+      "provider": "LinkedIn Ireland Unlimited Company",
+      "purpose": "Campaign measurement. Loaded only after the visitor accepts analytics.",
+      "enabled": false,
+      "requiresConsent": true,
+      "envVar": "NEXT_PUBLIC_LINKEDIN_PARTNER_ID",
+      "cookies": [
+        { "name": "li_sugr", "purpose": "Browser identifier for LinkedIn measurement", "duration": "90 days" },
+        { "name": "bcookie", "purpose": "Browser identifier", "duration": "1 year" }
+      ],
+      "note": "Off by default (D-09). Becomes active only when NEXT_PUBLIC_LINKEDIN_PARTNER_ID is set."
+    }
+  ]
+}

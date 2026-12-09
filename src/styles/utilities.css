@@ -1,0 +1,94 @@
+/* Layout utilities shared by components (plan/03 §4). */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.container--prose {
+  max-width: calc(var(--measure-prose) + 2 * var(--gutter));
+}
+
+.container--wide {
+  max-width: none;
+}
+
+.stack > * + * {
+  margin-top: var(--stack-gap, var(--space-4));
+}
+
+.eyebrow {
+  font-size: var(--text-caption-size);
+  line-height: var(--text-caption-line);
+  font-weight: var(--text-caption-weight);
+  letter-spacing: var(--text-caption-tracking);
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.lead {
+  font-size: var(--text-lead-size);
+  line-height: var(--text-lead-line);
+  color: var(--color-ink);
+  max-width: var(--measure-prose);
+}
+
+.small {
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-line);
+}
+
+.muted {
+  color: var(--color-ink-muted);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.prose-measure {
+  max-width: var(--measure-prose);
+}
+
+/* Section heading with the brand rule: gold by default, page accent while a tile is active (plan/07 §B6). */
+.rule-heading {
+  position: relative;
+  padding-bottom: var(--space-3);
+}
+
+.rule-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3rem;
+  height: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--color-brand-gold);
+  transition: background-color var(--motion-slow) var(--ease-standard);
+}
+
+html[data-accent-active] .rule-heading::after {
+  background: var(--accent);
+}
+
+@media (forced-colors: active) {
+  .rule-heading::after {
+    background: CanvasText;
+  }
+}

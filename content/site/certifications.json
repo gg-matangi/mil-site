@@ -1,0 +1,99 @@
+{
+  "certificates": [
+    {
+      "id": "iso-9001",
+      "name": "ISO 9001:2015",
+      "standard": "Quality management system",
+      "badges": ["ISO 9001:2015"],
+      "issuer": null,
+      "validity": null,
+      "file": "/documents/certificates/iso-9001-matangi-industries.pdf",
+      "sizeKb": 216,
+      "publish": true,
+      "source": "audit/03_assets/documents/ISO-9001-Matangi-Industries.pdf",
+      "note": "PH-04: issuer and validity dates not stated in the audit text; owner to supply."
+    },
+    {
+      "id": "iso-14001-45001",
+      "name": "ISO 14001:2015 & ISO 45001:2018",
+      "standard": "Environmental management and occupational health & safety management systems",
+      "badges": ["ISO 14001:2015", "ISO 45001:2018"],
+      "issuer": null,
+      "validFrom": "2024",
+      "validTo": "2027",
+      "validity": "2024–2027",
+      "file": "/documents/certificates/iso-14001-2015-and-iso-45001-2018-2024-27.pdf",
+      "sizeKb": 271,
+      "publish": true,
+      "source": "audit/03_assets/documents/ISO-14001-2015-and-ISO-45001-2018-2024-27.pdf",
+      "note": "Validity taken from the file name (2024-27). PH-04: issuer to be supplied."
+    },
+    {
+      "id": "halal",
+      "name": "Halal certificate",
+      "badges": ["Halal"],
+      "issuer": null,
+      "validFrom": "2023",
+      "validTo": "2026",
+      "validity": "2023–2026",
+      "file": "/documents/certificates/halal-certificate-2023-2026.pdf",
+      "sizeKb": 2389,
+      "publish": true,
+      "source": "audit/03_assets/documents/Halal-certificate-2023-2026.pdf",
+      "note": "Validity taken from the file name. PH-04: issuer to be supplied."
+    },
+    {
+      "id": "kosher",
+      "name": "Kosher certificate",
+      "badges": ["Kosher"],
+      "issuer": null,
+      "validFrom": "2025",
+      "validTo": "2027",
+      "validity": "2025–2027",
+      "file": "/documents/certificates/kosher-certificate-matangi-2025-2027.pdf",
+      "sizeKb": 414,
+      "publish": true,
+      "source": "audit/03_assets/documents/Kosher-certificate-Matangi-2025-2027.pdf",
+      "note": "Validity taken from the file name. PH-04: issuer to be supplied."
+    },
+    {
+      "id": "effci-gmp",
+      "name": "EFfCI GMP certificate",
+      "badges": ["EFfCI GMP"],
+      "file": "/documents/certificates/effci-gmp-certificate.pdf",
+      "sizeKb": 602,
+      "publish": false,
+      "source": "audit/03_assets/documents/EFfCI_GMP-Certificate.pdf",
+      "note": "D-14: not published until the owner confirms it is current. The old site mislabelled this file as ISO 27002."
+    },
+    {
+      "id": "iso-27001",
+      "name": "ISO 27001 certificate",
+      "badges": ["ISO 27001"],
+      "file": "/documents/certificates/iso-27001-certificate.pdf",
+      "sizeKb": 555,
+      "publish": false,
+      "source": "audit/03_assets/documents/ISO-27001-certificate.pdf",
+      "note": "D-14: not published until the owner confirms (old footer said ISO 27002)."
+    },
+    {
+      "id": "rspo-scc",
+      "name": "RSPO Supply Chain Certification",
+      "badges": ["RSPO SCC"],
+      "file": "/documents/certificates/rspo-scc-certificate.pdf",
+      "sizeKb": 356,
+      "publish": false,
+      "source": "audit/03_assets/documents/RSPO-SCC-certificate.pdf",
+      "note": "D-14: not published until the owner confirms it is current."
+    }
+  ],
+  "memberships": [
+    { "id": "ecovadis", "name": "EcoVadis rating", "publish": false, "source": "audit/04_business_info/certifications_legal.md", "note": "D-14: level and year to be confirmed." },
+    { "id": "great-place-to-work", "name": "Great Place To Work certification", "publish": false, "source": "audit/04_business_info/certifications_legal.md", "note": "D-14: validity period to be confirmed." },
+    { "id": "sedex", "name": "Sedex membership", "publish": false, "source": "audit/02_pages/research-and-development/content.md", "note": "D-14." },
+    { "id": "together-for-sustainability", "name": "Together for Sustainability", "publish": false, "source": "audit/02_pages/research-and-development/content.md", "note": "D-14." },
+    { "id": "reach", "name": "REACH compliance", "publish": false, "source": "audit/04_business_info/certifications_legal.md", "note": "D-14: no registration numbers shown on the old site." },
+    { "id": "un-global-compact", "name": "UN Global Compact", "publish": false, "source": "audit/04_business_info/certifications_legal.md", "note": "D-14: found off-site only." }
+  ],
+  "source": ["audit/04_business_info/certifications_legal.md", "audit/03_assets/documents/"]
+}

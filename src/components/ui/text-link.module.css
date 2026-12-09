@@ -1,0 +1,26 @@
+.link {
+  display: inline;
+  font-weight: 500;
+}
+
+.external {
+  display: inline-block;
+  margin-left: 0.25em;
+  vertical-align: -0.125em;
+}
+
+.standalone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+}
+
+.arrow {
+  flex: none;
+  transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+.standalone:hover .arrow {
+  transform: translateX(2px);
+}

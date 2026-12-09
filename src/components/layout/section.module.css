@@ -1,0 +1,37 @@
+.section {
+  padding-block: var(--space-8);
+}
+
+.tight {
+  padding-block: var(--space-7);
+}
+
+.surface {
+  background: var(--color-surface);
+}
+
+.band {
+  background: var(--color-ink-band);
+  color: var(--color-paper);
+}
+
+.header {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  max-width: var(--measure-prose);
+}
+
+.intro {
+  color: var(--color-ink-muted);
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: var(--space-9);
+  }
+
+  .tight {
+    padding-block: var(--space-8);
+  }
+}

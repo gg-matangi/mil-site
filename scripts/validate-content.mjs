@@ -1,5 +1,6 @@
 // Validates every content file with the zod schemas in src/lib/content-schemas.ts.
-// Usage: node scripts/validate-content.mjs [--dir content]
+// Usage: node scripts/validate-content.mjs [--dir content] [--check-built]
+//   --check-built: also require every tile href to exist in the current build (.next), task M4-07.
 // Exit 0 = valid. Exit 1 = prints "<file>: <field>: <message>" for every problem.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -125,11 +126,12 @@ if (isRealContent && problems.length === 0) {
       for (const m of loaded.markets) routes.add(`/industry/${m.slug}/`);
       for (const c of loaded.chemistries) routes.add(`/chemistry/${c.slug}/`);
       let built = null;
-      try {
+      if (args.includes('--check-built')) try {
         const { hasBuiltHtml, appDir } = await import('./lib/built-html.mjs');
-        if (fs.existsSync(appDir)) built = hasBuiltHtml;
+        if (!fs.existsSync(appDir)) throw new Error('no build');
+        built = hasBuiltHtml;
       } catch {
-        built = null;
+        problems.push('content/boards/tiles.json: --check-built needs a build (run npm run build first)');
       }
       for (const t of tiles) {
         const route = t.href.split('#')[0];
