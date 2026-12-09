@@ -33,3 +33,5 @@ Thumbs.db
 
 # local tooling
 .claude/
+reports/lighthouse/mobile/
+reports/lighthouse/desktop/

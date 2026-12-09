@@ -1,0 +1,114 @@
+/* Stage box: reserves its exact space from the first paint (aspect-ratio / fixed height), so the
+   canvas replacing the poster causes no layout shift (CLS 0). */
+.stage {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+  margin: 0;
+}
+
+.box {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 50% 38%, var(--accent-tint) 0, transparent 62%),
+    var(--color-paper);
+  transition: background-color var(--motion-slow) var(--ease-standard);
+  overflow: hidden;
+}
+
+.hero .box {
+  height: 240px;
+}
+
+.host {
+  width: 280px;
+}
+
+.host .box {
+  height: 320px;
+}
+
+.poster,
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.poster {
+  transition: opacity var(--motion-slow) var(--ease-standard);
+}
+
+.posterHead {
+  fill: var(--accent);
+  transition: fill var(--motion-slow) var(--ease-standard);
+}
+
+.canvas {
+  opacity: 0;
+  transition: opacity var(--motion-slow) var(--ease-standard);
+}
+
+.stage[data-canvas-ready] .canvas {
+  opacity: 1;
+}
+
+.stage[data-canvas-ready] .poster {
+  opacity: 0;
+}
+
+.canvas :global(canvas) {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  touch-action: pan-y;
+}
+
+/* The control row keeps its height whether or not the button is shown (no layout shift). */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+
+.pause {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-1) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-ink-muted);
+  font-size: var(--text-caption-size);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pause:hover {
+  color: var(--color-ink);
+}
+
+.pause[aria-pressed='true'] {
+  color: var(--color-ink);
+}
+
+@media (min-width: 1024px) {
+  .hero .box {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    max-height: 560px;
+  }
+}
+
+@media (forced-colors: active) {
+  .posterHead {
+    fill: CanvasText;
+  }
+}

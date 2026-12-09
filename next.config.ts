@@ -18,6 +18,8 @@ const isVercelNonProduction = vercelEnv === 'preview' || vercelEnv === 'developm
 // CSP from plan/02 §5, adapted for Vercel (DECISIONS.md, D-11 resolved):
 // Cloudflare Insights origins removed, Turnstile kept, Vercel Analytics script origin added,
 // vercel.live (preview toolbar) allowed only outside Vercel production.
+// 'wasm-unsafe-eval' lets the bundled meshopt decoder (WebAssembly) decompress the character model;
+// it permits WebAssembly compilation only, not eval() of JavaScript.
 function contentSecurityPolicy(): string {
   const preview = isVercelNonProduction ? ' https://vercel.live' : '';
   const ga = process.env.NEXT_PUBLIC_GA4_ID ? ' https://www.googletagmanager.com' : '';
@@ -28,7 +30,7 @@ function contentSecurityPolicy(): string {
   const liConnect = process.env.NEXT_PUBLIC_LINKEDIN_PARTNER_ID ? ' https://px.ads.linkedin.com' : '';
   return [
     "default-src 'self'",
-    `script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://va.vercel-scripts.com${ga}${li}${preview}`,
+    `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://va.vercel-scripts.com${ga}${li}${preview}`,
     "style-src 'self' 'unsafe-inline'",
     `img-src 'self' data: blob:${liConnect}${preview}`,
     "font-src 'self'",

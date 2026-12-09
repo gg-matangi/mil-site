@@ -21,12 +21,9 @@
   grid-column: span 2;
 }
 
+/* No fixed aspect ratio: rows are at least --tile-min-height and grow with the text, so nothing is
+   ever clipped (long chemical names, 200 % zoom). */
 @media (max-width: 767.98px) {
-  .home .item:not([data-featured]),
-  .compact .item {
-    aspect-ratio: 1;
-  }
-
   .home .item[data-featured] {
     min-height: calc(var(--tile-min-height) * 0.85);
   }

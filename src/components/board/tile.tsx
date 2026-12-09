@@ -6,6 +6,8 @@ import type { TileData } from '@/lib/content-schemas';
 import { hueColors } from '@/lib/hues';
 import styles from './tile.module.css';
 
+const NBSP = String.fromCharCode(160); // keeps the number row height on tiles without a number
+
 export type TileVariant = 'home' | 'large' | 'compact' | 'mini';
 
 /**
@@ -26,7 +28,6 @@ export function Tile({ tile, variant, icon }: { tile: TileData; variant: TileVar
         mini && styles.mini,
         featured && styles.featured,
         variant === 'large' && styles.large,
-        tile.number !== null && !mini && styles.hasNumber,
       )}
       style={style}
       data-tile-id={tile.id}
@@ -43,8 +44,8 @@ export function Tile({ tile, variant, icon }: { tile: TileData; variant: TileVar
       ) : (
         <>
           <span className={styles.header} aria-hidden="true">
+            <span className={styles.number}>{tile.number !== null ? String(tile.number).padStart(2, '0') : NBSP}</span>
             <span className={styles.symbol}>{tile.symbol}</span>
-            {tile.number !== null ? <span className={styles.number}>{String(tile.number).padStart(2, '0')}</span> : null}
           </span>
           {icon ? (
             <span className={styles.icon} aria-hidden="true">
@@ -55,12 +56,7 @@ export function Tile({ tile, variant, icon }: { tile: TileData; variant: TileVar
           )}
           <span className={styles.body}>
             <span className={styles.title}>{tile.title}</span>
-            {tile.description ? (
-              <>
-                <span className="visually-hidden">, </span>
-                <span className={styles.desc}>{tile.description}</span>
-              </>
-            ) : null}
+            {tile.description ? <span className={styles.desc}>{tile.description}</span> : null}
           </span>
           <Icon name="arrow-right" size={20} className={styles.arrow} />
         </>

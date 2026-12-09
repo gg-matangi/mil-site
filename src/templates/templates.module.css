@@ -1,0 +1,61 @@
+/* Small layout helpers shared by the page templates. */
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-6);
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.stackLarge {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.twoCol {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.prose {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--measure-prose);
+}
+
+.center {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+@media (min-width: 1024px) {
+  .twoCol {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--space-8);
+    align-items: start;
+  }
+
+  .hubIntro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-7);
+    align-items: center;
+  }
+}
+
+.hostStage {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hostStage {
+    display: block;
+  }
+}

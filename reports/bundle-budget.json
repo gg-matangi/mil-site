@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-09T12:06:28.376Z",
+  "budgets": {
+    "routeInitialJsKb": 170,
+    "threeDChunkKb": 350,
+    "fontsKb": 120,
+    "fontPreloads": 2
+  },
+  "routes": [
+    {
+      "route": "/",
+      "scripts": 7,
+      "gzipBytes": 148203,
+      "fontPreloads": 1,
+      "gzipKb": 144.7
+    },
+    {
+      "route": "/404.html",
+      "scripts": 6,
+      "gzipBytes": 143887,
+      "fontPreloads": 0,
+      "gzipKb": 140.5
+    }
+  ],
+  "maxRouteInitialJsKb": 144.7,
+  "threeD": {
+    "gzipKb": 257.2,
+    "referencedByHtml": false,
+    "files": [
+      {
+        "file": "/_next/static/chunks/1f83l-9bbqg-g.js",
+        "gzipKb": 257.2
+      }
+    ]
+  },
+  "fonts": {
+    "totalKb": 59.2,
+    "files": [
+      {
+        "file": "/_next/static/media/ibm_plex_mono_latin_500_normal.16gqt2n49kbz0.woff2",
+        "bytes": 14904
+      },
+      {
+        "file": "/_next/static/media/ibm_plex_sans_latin_wght_normal-s.p.15jby9eboz7vb.woff2",
+        "bytes": 45712
+      }
+    ]
+  },
+  "excludedNomoduleScripts": [
+    {
+      "file": "/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "gzipKb": 38.6,
+      "note": "legacy polyfills, nomodule: not fetched by modern browsers"
+    }
+  ],
+  "failures": []
+}

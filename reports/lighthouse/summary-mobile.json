@@ -1,0 +1,27 @@
+{
+  "preset": "mobile",
+  "generatedAt": "2026-12-09T12:07:18.940Z",
+  "machine": {
+    "platform": "Windows_NT 10.0.26300",
+    "cpu": "Intel(R) Core(TM) Ultra 5 235U",
+    "cores": 14,
+    "memoryGb": 31
+  },
+  "lighthouseVersion": "13.6.0",
+  "note": "Medians of the runs per URL. /contact/thank-you/ and /404.html are noindex by design, so their SEO category (audit \"is-crawlable\") is reported but not asserted.",
+  "assertPassed": true,
+  "rows": [
+    {
+      "url": "/",
+      "runs": 3,
+      "performance": 0.99,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1075,
+      "cls": 0,
+      "tbtMs": 102,
+      "totalBytes": 257751
+    }
+  ]
+}
