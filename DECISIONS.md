@@ -10,7 +10,7 @@ Newest entries are added at the end of each section. Dates are 2026-12-09 unless
 - **Toolchain:** Node v24.21.0, npm 11.19.0, git 2.56.1 (Windows 11).
 - **Mode:** plan complete → roadmap followed.
 - **GitHub remote:** `git ls-remote https://github.com/gg-matangi/mil-site.git` succeeded and returned no refs (empty repository, reachable). Nothing is ever pushed by the build.
-- **Git identity:** this machine has **no git identity configured** (`git config user.name` is empty, no `~/.gitconfig`). The build was told not to set or change the identity, so milestone commits are made with a clearly marked temporary author passed per command (`Matangi site build <site-build@matangi.invalid>`), without writing any git configuration. **Owner action before pushing:** set your identity and re-author the commits (commands in `DEPLOY_CHECKLIST.md`, section "Before the first push"). This matters on Vercel: deployments can be refused when the commit author is not a member of the Vercel team.
+- **Git identity:** this machine has **no git identity configured**. The owner chose the author on 10 December 2026: all commits carry `gg-matangi <342429018+gg-matangi@users.noreply.github.com>` (the GitHub account's no-reply address), passed per command; no git configuration was written. The owner pushed-by-request on the same day (`git push -u origin main`). **Clean-clone proof (10 December 2026):** a fresh `git clone` of this repository into a temporary folder with no `audit/` or `plan/` beside it: `npm ci` exit 0, `npm run build` exit 0, 57 static pages generated.
 
 ## 2. Deviations from the plan
 
