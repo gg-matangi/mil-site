@@ -8,7 +8,7 @@
     "node": ">=22.12 <25"
   },
   "scripts": {
-    "prebuild": "node scripts/build-tokens.mjs && node scripts/validate-content.mjs",
+    "prebuild": "node scripts/build-tokens.mjs && node scripts/validate-content.mjs && node scripts/build-redirects.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start -p 8788",

@@ -1,7 +1,9 @@
+import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import type { ReactNode } from 'react';
 import { AccentSync } from '@/components/board/accent-sync';
+import { ConsentBanner, CookieSettingsButton } from '@/components/layout/consent-banner';
 import { CtaBand } from '@/components/layout/cta-band';
 import { SiteFooter } from '@/components/layout/site-footer';
 import { SiteHeader } from '@/components/layout/site-header';
@@ -9,7 +11,8 @@ import { SkipLink } from '@/components/layout/skip-link';
 import { JsonLd } from '@/components/seo/json-ld';
 import { organizationSchema } from '@/components/seo/schema';
 import { getCompany, getContacts } from '@/lib/content';
-import { SITE_NAME, SITE_URL } from '@/lib/site-url';
+import { IS_VERCEL_PRODUCTION, SITE_NAME, SITE_URL } from '@/lib/site-url';
+import { activeConsentTools } from '@/lib/tracking';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
 import '@/styles/utilities.css';
@@ -61,6 +64,8 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  // Tools that need consent exist only when the owner has configured them (D-09): none by default.
+  const consentTools = activeConsentTools();
   return (
     <html lang="en" className={`${ibmPlexSans.variable} ${ibmPlexMono.variable}`}>
       <body>
@@ -68,8 +73,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <SiteHeader />
         {children}
         <CtaBand />
-        <SiteFooter />
+        <SiteFooter cookieSettings={consentTools.length ? <CookieSettingsButton /> : undefined} />
         <AccentSync />
+        {consentTools.length ? <ConsentBanner tools={consentTools} /> : null}
+        {/* Vercel Web Analytics: cookieless, production deployment only (never in dev, tests or previews). */}
+        {IS_VERCEL_PRODUCTION ? <Analytics /> : null}
         <JsonLd data={organizationSchema(getCompany(), getContacts())} />
       </body>
     </html>

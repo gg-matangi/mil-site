@@ -118,5 +118,14 @@ const out = path.join(siteRoot, 'content', 'boards', 'tiles.json');
 const json = JSON.stringify({ tiles }, null, 2) + '\n';
 fs.mkdirSync(path.dirname(out), { recursive: true });
 if (!fs.existsSync(out) || fs.readFileSync(out, 'utf8') !== json) fs.writeFileSync(out, json);
+// Options of the enquiry form's "Market or chemistry" select (also the server-side allow-list).
+const interests = [
+  ...markets.map((m) => ({ value: `market:${m.slug}`, label: m.title, group: 'Markets' })),
+  ...chemistries.map((c) => ({ value: `chemistry:${c.slug}`, label: c.title, group: 'Chemistries' })),
+];
+const interestsFile = path.join(siteRoot, 'src', 'data', 'interests.json');
+const interestsJson = JSON.stringify(interests, null, 2) + '\n';
+fs.mkdirSync(path.dirname(interestsFile), { recursive: true });
+if (!fs.existsSync(interestsFile) || fs.readFileSync(interestsFile, 'utf8') !== interestsJson) fs.writeFileSync(interestsFile, interestsJson);
 const count = (k) => tiles.filter((t) => t.kind === k).length;
 console.log(`build-tiles: ${count('market')} market + ${count('chemistry')} chemistry + ${count('family')} family + ${count('service')} service tiles -> content/boards/tiles.json`);

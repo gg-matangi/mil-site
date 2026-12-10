@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-10T04:26:41.079Z",
+  "mapRows": 2485,
+  "rules": 429,
+  "ruleLimit": 1024,
+  "checked": {
+    "redirects": 2313,
+    "keep": 167,
+    "platformPaths": 5
+  },
+  "passed": {
+    "redirectsOk": 2312,
+    "keepOk": 167,
+    "notFoundOk": 5,
+    "blogFallback": 117,
+    "pendingPost": 1
+  },
+  "staticFailures": 0,
+  "failures": []
+}

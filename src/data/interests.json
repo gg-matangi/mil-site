@@ -1,0 +1,182 @@
+[
+  {
+    "value": "market:agrochemicals",
+    "label": "Agro Chemicals",
+    "group": "Markets"
+  },
+  {
+    "value": "market:personal-and-home-care",
+    "label": "Personal and Home Care",
+    "group": "Markets"
+  },
+  {
+    "value": "market:paints-and-pigments",
+    "label": "Paints and Pigments",
+    "group": "Markets"
+  },
+  {
+    "value": "market:textile",
+    "label": "Textile",
+    "group": "Markets"
+  },
+  {
+    "value": "market:food-additives",
+    "label": "Food Additives",
+    "group": "Markets"
+  },
+  {
+    "value": "market:lube-additives",
+    "label": "Lube Additives",
+    "group": "Markets"
+  },
+  {
+    "value": "market:oil-and-gas",
+    "label": "Oil and Gas",
+    "group": "Markets"
+  },
+  {
+    "value": "market:industrial-care",
+    "label": "Industrial Care",
+    "group": "Markets"
+  },
+  {
+    "value": "chemistry:fatty-alcohol-ethoxylate",
+    "label": "Fatty Alcohol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:branched-fatty-alcohol-ethoxylate",
+    "label": "Branched Fatty Alcohol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:acid-ethoxylate",
+    "label": "Acid Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:ethoxylated-amine",
+    "label": "Amine Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:stearyl-alcohol-propoxylate",
+    "label": "Stearyl Alcohol Propoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:alkyl-phenol-ethoxylated",
+    "label": "Alkyl Phenol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:phenol-ethoxylate",
+    "label": "Phenol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:butylphenol-ethoxylate",
+    "label": "Butyl Phenol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:card-phenol-ethoxylate",
+    "label": "Card Phenol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:toludine-ethoxylate",
+    "label": "Toluidine Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:castor-oil-ethoxylate",
+    "label": "Castor Oil Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:peg-hydrogenated-castor-oil",
+    "label": "PEG Hydrogenated Castor Oil",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:glycerine-ethoxylate",
+    "label": "Glycerin Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:sorbitol-ethoxylate",
+    "label": "Sorbitol Ethoxylate",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:sorbitan-ester",
+    "label": "Sorbitan Ester",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:ethoxylated-sorbitan-ester",
+    "label": "Polysorbates (Sorbitan Ester Ethoxylate)",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:glyceryl-ester",
+    "label": "Glyceryl Ester",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:peg-esters",
+    "label": "PEG Ester",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:speciality-ester",
+    "label": "Specialty Ester",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:peg",
+    "label": "Polyethylene Glycol (PEG)",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:eopo-block-copolymer",
+    "label": "EO-PO Block Copolymer",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:anionic-surfactants",
+    "label": "Anionic Surfactants",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:phosphate-ester",
+    "label": "Phosphate Ester",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:mild-surfactants",
+    "label": "Mild Surfactant",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:phenoxyethanol",
+    "label": "Phenoxyethanol",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:phenoxyethanol-blends",
+    "label": "Phenoxyethanol Blends",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:resin",
+    "label": "Resin",
+    "group": "Chemistries"
+  },
+  {
+    "value": "chemistry:resin-ethoxylates",
+    "label": "Resin Ethoxylates",
+    "group": "Chemistries"
+  }
+]

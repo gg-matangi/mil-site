@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:06:28.376Z",
+  "generatedAt": "2026-12-10T04:33:38.681Z",
   "budgets": {
     "routeInitialJsKb": 170,
     "threeDChunkKb": 350,
@@ -8,21 +8,385 @@
   },
   "routes": [
     {
-      "route": "/",
-      "scripts": 7,
-      "gzipBytes": 148203,
+      "route": "/contact/",
+      "scripts": 8,
+      "gzipBytes": 154528,
       "fontPreloads": 1,
-      "gzipKb": 144.7
+      "gzipKb": 150.9
+    },
+    {
+      "route": "/",
+      "scripts": 8,
+      "gzipBytes": 151535,
+      "fontPreloads": 1,
+      "gzipKb": 148
+    },
+    {
+      "route": "/blog/",
+      "scripts": 8,
+      "gzipBytes": 148001,
+      "fontPreloads": 1,
+      "gzipKb": 144.5
     },
     {
       "route": "/404.html",
-      "scripts": 6,
-      "gzipBytes": 143887,
+      "scripts": 7,
+      "gzipBytes": 147199,
       "fontPreloads": 0,
-      "gzipKb": 140.5
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/about/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/blog/benefits-using-wetting-agents-pesticide-applications/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/capability/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/careers/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/certificate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistries/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/acid-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/alkyl-phenol-ethoxylated/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/anionic-surfactants/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/branched-fatty-alcohol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/butylphenol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/card-phenol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/castor-oil-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/eopo-block-copolymer/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/ethoxylated-amine/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/ethoxylated-sorbitan-ester/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/fatty-alcohol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/glycerine-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/glyceryl-ester/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/mild-surfactants/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/peg-esters/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/peg-hydrogenated-castor-oil/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/peg/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/phenol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/phenoxyethanol-blends/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/phenoxyethanol/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/phosphate-ester/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/resin-ethoxylates/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/resin/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/sorbitan-ester/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/sorbitol-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/speciality-ester/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/stearyl-alcohol-propoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/chemistry/toludine-ethoxylate/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/contact/thank-you/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/custom-synthesis/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/environment/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/agrochemicals/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/food-additives/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/industrial-care/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/lube-additives/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/oil-and-gas/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/paints-and-pigments/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/personal-and-home-care/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/industry/textile/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/market-application/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/privacy-policy/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/product/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/research-and-development/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
+    },
+    {
+      "route": "/terms-of-use/",
+      "scripts": 7,
+      "gzipBytes": 147199,
+      "fontPreloads": 1,
+      "gzipKb": 143.7
     }
   ],
-  "maxRouteInitialJsKb": 144.7,
+  "maxRouteInitialJsKb": 150.9,
   "threeD": {
     "gzipKb": 257.2,
     "referencedByHtml": false,
