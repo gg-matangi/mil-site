@@ -94,7 +94,7 @@ export function Icon({
   return (
     <svg
       {...a11y}
-      className={className}
+      className={className ? `icon ${className}` : 'icon'}
       width={size}
       height={size}
       viewBox="0 0 24 24"

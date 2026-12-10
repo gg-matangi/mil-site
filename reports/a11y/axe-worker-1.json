@@ -1,7 +1,107 @@
 [
   {
     "url": "/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/",
     "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/product/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/product/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/market-application/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/market-application/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/chemistries/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/chemistries/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/industry/agrochemicals/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/industry/agrochemicals/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/industry/food-additives/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/industry/food-additives/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/chemistry/fatty-alcohol-ethoxylate/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/chemistry/fatty-alcohol-ethoxylate/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/chemistry/resin/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/chemistry/resin/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/custom-synthesis/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/custom-synthesis/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/research-and-development/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/research-and-development/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/capability/",
+    "width": 360,
     "violations": []
   }
 ]

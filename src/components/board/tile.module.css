@@ -152,7 +152,7 @@
 
 .featured .desc {
   font-size: var(--text-small-size);
-  max-width: 44ch;
+  max-width: 26.4em; /* 44 characters */
 }
 
 .large .title {
@@ -178,7 +178,7 @@
 }
 
 .mini .symbol {
-  min-width: 3ch;
+  min-width: 1.8em; /* 3 characters */
   font-size: 1.125rem;
 }
 

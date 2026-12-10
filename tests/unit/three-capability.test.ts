@@ -65,10 +65,15 @@ describe('runtime frame budget', () => {
     expect(verdict).toBe('ok');
   });
 
-  it('keeps its verdict once decided', () => {
+  it('keeps measuring after a good window and switches off when the device slows down later', () => {
     const budget = createFrameBudget({ windowMs: 100 });
     for (let i = 0; i < 10; i++) budget.sample(20);
     expect(budget.verdict).toBe('ok');
-    expect(budget.sample(200)).toBe('ok');
+    let verdict = budget.verdict;
+    for (let i = 0; i < 5 && verdict !== 'slow'; i++) verdict = budget.sample(90);
+    expect(verdict).toBe('slow');
+    // 'slow' is final.
+    for (let i = 0; i < 50; i++) budget.sample(10);
+    expect(budget.verdict).toBe('slow');
   });
 });

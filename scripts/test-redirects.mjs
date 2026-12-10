@@ -5,6 +5,8 @@
 //      with the status and Location the map says; kept pages answer 200; the platform paths
 //      (/wp-admin, /wp-content, /cdn-cgi) are never redirected to a page.
 // Writes reports/redirects.json. Exit 1 on any failure.
+// --base=https://host  tests a deployed site instead of a local server (needs a local build of the
+//                      same commit for the static part; writes reports/redirects-remote.json).
 import fs from 'node:fs';
 import path from 'node:path';
 import { hasBuiltHtml, readBuiltHtml } from './lib/built-html.mjs';
@@ -47,7 +49,13 @@ if (rules.length > MAX_RULES) fail('too-many-rules', { rules: rules.length, limi
 const staticFailures = failures.length;
 
 // ---- 2. live --------------------------------------------------------------------------------------
-const server = await ensureServer({ port: 8788 });
+const remoteArg = process.argv.find((a) => a.startsWith('--base='));
+const remoteBase = remoteArg ? remoteArg.slice('--base='.length).replace(/\/+$/, '') : null;
+if (remoteBase && !/^https?:\/\/[^/]+$/.test(remoteBase)) {
+  console.error('test-redirects: --base must be an origin such as https://www.example.com');
+  process.exit(1);
+}
+const server = remoteBase ? { base: remoteBase, stop: async () => {} } : await ensureServer({ port: 8788 });
 const results = { redirectsOk: 0, keepOk: 0, notFoundOk: 0, blogFallback: 0, pendingPost: 0 };
 const get = (p) => fetch(server.base + p, { redirect: 'manual' });
 const locationPath = (res) => {
@@ -114,6 +122,7 @@ try {
 
 const report = {
   generatedAt: new Date().toISOString(),
+  target: remoteBase ?? 'local next start (port 8788)',
   mapRows: rows.length,
   rules: rules.length,
   ruleLimit: MAX_RULES,
@@ -123,7 +132,7 @@ const report = {
   failures,
 };
 fs.mkdirSync(path.join(siteRoot, 'reports'), { recursive: true });
-fs.writeFileSync(path.join(siteRoot, 'reports', 'redirects.json'), JSON.stringify(report, null, 2) + '\n');
+fs.writeFileSync(path.join(siteRoot, 'reports', remoteBase ? 'redirects-remote.json' : 'redirects.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(`test-redirects: ${rows.length} mapped URLs, ${rules.length} rules (limit ${MAX_RULES})`);
 console.log(`  301 rows with the expected status and Location: ${results.redirectsOk}/${redirecting.length - results.pendingPost}${results.pendingPost ? `; ${results.pendingPost} more point to a blog post that is not migrated yet (temporary 302 to /blog/)` : ''}`);
 console.log(`  kept pages answering 200: ${results.keepOk - results.blogFallback}; blog posts not migrated yet (temporary 302 to /blog/): ${results.blogFallback}`);

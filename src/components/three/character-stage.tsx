@@ -39,10 +39,13 @@ export function CharacterStage({
   children: ReactNode;
 }) {
   const boxRef = useRef<HTMLDivElement>(null);
+  const controlsRef = useRef<HTMLDivElement>(null);
   const [mode, setMode] = useState<StageMode>('pending');
   const [ready, setReady] = useState(false);
   const [paused, setPaused] = useState(false);
   const [perfGuard, setPerfGuard] = useState(true);
+
+  const deactivateRef = useRef<(next: StageMode) => void>(() => {});
 
   useEffect(() => {
     let cancelled = false;
@@ -86,7 +89,7 @@ export function CharacterStage({
         if (cancelled) return;
         setMode(capability);
         void batterySaysOff().then((off) => {
-          if (off && !cancelled) setMode('none');
+          if (off && !cancelled) deactivateRef.current('none');
         });
       });
     };
@@ -139,14 +142,19 @@ export function CharacterStage({
     });
   }, []);
   const onReady = useCallback(() => setReady(true), []);
-  const onError = useCallback(() => {
+  // Switching the character off removes the pause button. If that button has keyboard focus, focus
+  // moves to the stage itself instead of being lost.
+  const deactivate = useCallback((next: StageMode) => {
+    const hadFocus = Boolean(controlsRef.current?.contains(document.activeElement));
     setReady(false);
-    setMode('error');
+    setMode(next);
+    if (hadFocus) requestAnimationFrame(() => boxRef.current?.focus());
   }, []);
-  const onSlow = useCallback(() => {
-    setReady(false);
-    setMode('none');
-  }, []);
+  useEffect(() => {
+    deactivateRef.current = deactivate;
+  }, [deactivate]);
+  const onError = useCallback(() => deactivate('error'), [deactivate]);
+  const onSlow = useCallback(() => deactivate('none'), [deactivate]);
 
   return (
     <figure
@@ -156,7 +164,7 @@ export function CharacterStage({
       data-canvas-ready={active && ready ? '' : undefined}
       data-placeholder={CHARACTER_IS_PLACEHOLDER ? 'true' : undefined}
     >
-      <div ref={boxRef} className={styles.box}>
+      <div ref={boxRef} className={styles.box} tabIndex={-1}>
         {children}
         {active ? (
           <div className={styles.canvas}>
@@ -173,7 +181,7 @@ export function CharacterStage({
         ) : null}
       </div>
       <figcaption className="visually-hidden">{caption}</figcaption>
-      <div className={styles.controls}>{active ? <PausePlayButton paused={paused} onToggle={togglePaused} /> : null}</div>
+      <div ref={controlsRef} className={styles.controls}>{active ? <PausePlayButton paused={paused} onToggle={togglePaused} /> : null}</div>
     </figure>
   );
 }

@@ -15,7 +15,7 @@
 .bar {
   display: flex;
   align-items: center;
-  gap: var(--space-4);
+  gap: var(--space-3);
   min-height: var(--header-height);
 }
 
@@ -28,7 +28,7 @@
 }
 
 .logo img {
-  width: 150px;
+  width: 128px;
   height: auto;
 }
 
@@ -328,6 +328,10 @@
 }
 
 @media (min-width: 400px) {
+  .bar {
+    gap: var(--space-4);
+  }
+
   .logo img {
     width: 170px;
   }

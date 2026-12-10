@@ -1,6 +1,6 @@
 {
   "preset": "mobile",
-  "generatedAt": "2026-12-09T12:07:18.940Z",
+  "generatedAt": "2026-12-10T05:59:47.116Z",
   "machine": {
     "platform": "Windows_NT 10.0.26300",
     "cpu": "Intel(R) Core(TM) Ultra 5 235U",
@@ -9,19 +9,79 @@
   },
   "lighthouseVersion": "13.6.0",
   "note": "Medians of the runs per URL. /contact/thank-you/ and /404.html are noindex by design, so their SEO category (audit \"is-crawlable\") is reported but not asserted.",
-  "assertPassed": true,
+  "assertPassed": false,
   "rows": [
     {
       "url": "/",
       "runs": 3,
-      "performance": 0.99,
+      "performance": 1,
       "accessibility": 1,
       "bestPractices": 1,
       "seo": 1,
-      "lcpMs": 1075,
+      "lcpMs": 1217,
       "cls": 0,
-      "tbtMs": 102,
-      "totalBytes": 257751
+      "tbtMs": 63,
+      "totalBytes": 308600
+    },
+    {
+      "url": "/product/",
+      "runs": 3,
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1214,
+      "cls": 0,
+      "tbtMs": 46,
+      "totalBytes": 297245
+    },
+    {
+      "url": "/market-application/",
+      "runs": 3,
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1212,
+      "cls": 0,
+      "tbtMs": 54,
+      "totalBytes": 292585
+    },
+    {
+      "url": "/chemistries/",
+      "runs": 3,
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1063,
+      "cls": 0,
+      "tbtMs": 70,
+      "totalBytes": 273102
+    },
+    {
+      "url": "/industry/agrochemicals/",
+      "runs": 3,
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1063,
+      "cls": 0,
+      "tbtMs": 31,
+      "totalBytes": 306757
+    },
+    {
+      "url": "/industry/food-additives/",
+      "runs": 3,
+      "performance": 1,
+      "accessibility": 1,
+      "bestPractices": 1,
+      "seo": 1,
+      "lcpMs": 1062,
+      "cls": 0,
+      "tbtMs": 26,
+      "totalBytes": 301787
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:26:41.079Z",
+  "generatedAt": "2026-12-10T06:25:57.697Z",
+  "target": "local next start (port 8788)",
   "mapRows": 2485,
   "rules": 429,
   "ruleLimit": 1024,

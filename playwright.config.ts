@@ -31,7 +31,7 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      grepInvert: /@nowebgl|@hooks/,
+      grepInvert: /@nowebgl|@hooks|@perf|@3dperf/, // (@hooks also matches @hooks3d)
       use: { ...devices['Desktop Chrome'], channel, launchOptions: { args: webglArgs } },
     },
     {
@@ -40,8 +40,30 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'], channel, launchOptions: { args: ['--disable-webgl', '--disable-webgl2'] } },
     },
     {
+      // Interaction-timing tests (INP proxy). Run with --workers=1 (see the test:e2e script) and without
+      // the software-WebGL flags: those force GPU rasterisation through SwiftShader, which makes every
+      // frame of a large page slow and says nothing about the site.
+      name: 'perf',
+      grep: /@perf/,
+      use: { ...devices['Desktop Chrome'], channel },
+    },
+    {
+      // Tests that need the 3D character and the CPU to themselves (serial). They use the machine's real
+      // graphics hardware when the browser has it (the build machine: Intel integrated graphics via
+      // Direct3D 11), which is what visitors have. Set PW_SOFTWARE_WEBGL=1 on a machine without a GPU.
+      name: '3dperf',
+      grep: /@3dperf/,
+      use: { ...devices['Desktop Chrome'], channel, launchOptions: { args: process.env.PW_SOFTWARE_WEBGL === '1' ? webglArgs : [] } },
+    },
+    {
+      // 3D test against the test-only build (state hook), serial like 3dperf.
+      name: 'hooks3d',
+      grep: /@hooks3d/,
+      use: { ...devices['Desktop Chrome'], channel, baseURL: HOOKS_URL, launchOptions: { args: process.env.PW_SOFTWARE_WEBGL === '1' ? webglArgs : [] } },
+    },
+    {
       name: 'hooks',
-      grep: /@hooks/,
+      grep: /@hooks(?!3d)/,
       use: { ...devices['Desktop Chrome'], channel, baseURL: HOOKS_URL, launchOptions: { args: webglArgs } },
     },
   ],

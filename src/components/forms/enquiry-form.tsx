@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { AppLink } from '@/components/ui/app-link';
 import { Button } from '@/components/ui/button';
 import { defaultsFromInterest, ENQUIRY_TYPES, FIELD_ORDER, INTERESTS, type EnquiryField } from '@/lib/enquiry-fields';
@@ -37,6 +37,36 @@ const SUMMARY_LABELS: Record<string, string> = {
   country: 'Country',
   consent: 'Agreement',
 };
+/** The 36-option select is memoised: typing in another field must not re-render it. */
+const InterestSelect = memo(function InterestSelect({
+  value,
+  onChange,
+  onBlur,
+  invalid,
+  describedBy: described,
+}: {
+  value: string;
+  onChange: (value: string) => void;
+  onBlur: () => void;
+  invalid: boolean;
+  describedBy?: string;
+}) {
+  return (
+    <select id="field-interest" name="interest" className={styles.control} value={value} onChange={(e) => onChange(e.target.value)} onBlur={onBlur} aria-invalid={invalid || undefined} aria-describedby={described}>
+      <option value="">Not sure</option>
+      {['Markets', 'Chemistries'].map((group) => (
+        <optgroup key={group} label={group}>
+          {INTERESTS.filter((i) => i.group === group).map((i) => (
+            <option key={i.value} value={i.value}>
+              {i.label}
+            </option>
+          ))}
+        </optgroup>
+      ))}
+    </select>
+  );
+});
+
 const TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
 
 type Turnstile = {
@@ -127,7 +157,23 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
     if (status === 'success') successRef.current?.focus();
   }, [status]);
 
-  const set = <K extends keyof Values>(key: K, value: Values[K]) => setValues((v) => ({ ...v, [key]: value }));
+  // After a failed submit, focus moves to the error summary once it is in the DOM.
+  const focusSummary = useRef(false);
+  useEffect(() => {
+    if (focusSummary.current && summaryRef.current) {
+      focusSummary.current = false;
+      summaryRef.current.focus();
+    }
+  }, [errors]);
+
+  const set = useCallback(<K extends keyof Values>(key: K, value: Values[K]) => setValues((v) => ({ ...v, [key]: value })), []);
+  const setInterest = useCallback((value: string) => set('interest', value), [set]);
+  const setCountry = useCallback((value: string) => set('country', value), [set]);
+  // Latest values for the blur handlers, which stay stable so memoised fields do not re-render.
+  const latest = useRef({ values, attempted });
+  useEffect(() => {
+    latest.current = { values, attempted };
+  });
 
   // The zod schema (shared with the server) is a separate chunk: it is requested when the visitor
   // first touches the form, so it is not part of the page's initial JavaScript.
@@ -142,11 +188,15 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
   );
 
   // After a failed submit, a field is re-checked when the visitor leaves it.
-  const onBlur = (field: EnquiryField) => async () => {
-    if (!attempted) return;
-    const next = await validate(values);
-    setErrors((current) => ({ ...current, [field]: next[field] }));
-  };
+  const blurHandlers = useMemo(() => {
+    const make = (field: EnquiryField) => async () => {
+      if (!latest.current.attempted) return;
+      const next = await validate(latest.current.values);
+      setErrors((current) => ({ ...current, [field]: next[field] }));
+    };
+    return Object.fromEntries(FIELD_ORDER.map((field) => [field, make(field)])) as Record<EnquiryField, () => Promise<void>>;
+  }, [validate]);
+  const onBlur = (field: EnquiryField) => blurHandlers[field];
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -155,7 +205,7 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
     setErrors(found);
     if (Object.keys(found).length > 0) {
       setStatus('idle');
-      requestAnimationFrame(() => summaryRef.current?.focus());
+      focusSummary.current = true;
       return;
     }
     setStatus('submitting');
@@ -180,7 +230,7 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
       if (res.status === 422 && data.fields) {
         setErrors(data.fields);
         setStatus('idle');
-        requestAnimationFrame(() => summaryRef.current?.focus());
+        focusSummary.current = true;
         return;
       }
       if (res.status === 429) setStatus('rate-limited');
@@ -298,18 +348,7 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
 
       <div className={styles.row}>
         <FormField id="field-interest" label="Market or chemistry" error={errors.interest}>
-          <select {...inputProps('interest', 'field-interest')} onChange={(e) => set('interest', e.target.value)}>
-            <option value="">Not sure</option>
-            {['Markets', 'Chemistries'].map((group) => (
-              <optgroup key={group} label={group}>
-                {INTERESTS.filter((i) => i.group === group).map((i) => (
-                  <option key={i.value} value={i.value}>
-                    {i.label}
-                  </option>
-                ))}
-              </optgroup>
-            ))}
-          </select>
+          <InterestSelect value={values.interest} onChange={setInterest} onBlur={onBlur('interest')} invalid={Boolean(errors.interest)} describedBy={describedBy('field-interest', undefined, errors.interest)} />
         </FormField>
         <FormField id="field-product" label="Product name, trade name or CAS number" error={errors.product}>
           <input type="text" maxLength={200} {...inputProps('product', 'field-product')} onChange={(e) => set('product', e.target.value)} />
@@ -342,7 +381,7 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
         <CountrySelect
           id="field-country"
           value={values.country}
-          onChange={(v) => set('country', v)}
+          onChange={setCountry}
           onBlur={onBlur('country')}
           invalid={Boolean(errors.country)}
           describedBy={describedBy('field-country', undefined, errors.country)}
@@ -376,7 +415,7 @@ export function EnquiryForm({ turnstileSiteKey, generalEmail, nextText }: { turn
         <FieldError id="field-consent" error={errors.consent} />
       </div>
 
-      {turnstileSiteKey ? <div ref={turnstileBox} className={styles.turnstile} aria-label="Spam check" /> : null}
+      {turnstileSiteKey ? <div ref={turnstileBox} className={styles.turnstile} /> : null}
 
       <div className={styles.actions}>
         <Button type="submit" variant="cta" loading={submitting} disabled={submitting} icon={submitting ? undefined : 'arrow-right'}>

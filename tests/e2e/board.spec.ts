@@ -152,7 +152,8 @@ test.describe('page accent @accent', () => {
     const link = board(page).locator(`a[data-tile-id="${tile.id}"]`);
     await link.scrollIntoViewIfNeeded();
     await link.dispatchEvent('pointerdown', { pointerType: 'touch', bubbles: true, isPrimary: true });
-    expect(await accentOf(page)).toBe(hue(tile.hue).deep.toUpperCase());
+    // The accent follows right after the press is painted (well before a tap navigates).
+    await expect.poll(() => accentOf(page), { timeout: 1000 }).toBe(hue(tile.hue).deep.toUpperCase());
     expect(await page.evaluate(() => location.pathname)).toBe('/');
     await context.close();
   });

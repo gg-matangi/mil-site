@@ -1,21 +1,14 @@
-// Loads design tokens. The repository copy (design-tokens.json) is what Vercel builds from; when the
-// planning folder is present next to the repo (owner's machine) it is used and the copy is refreshed.
+// Loads design tokens from the repository copy (design-tokens.json). It started as a copy of
+// plan/design_tokens.json and is now the only source: the build never reads the planning folder, so
+// it gives the same result on the owner's machine, in a clean clone and on Vercel.
+// Differences from the plan file are listed in DECISIONS.md (DV-45: text measures in em, not ch).
 import fs from 'node:fs';
 import path from 'node:path';
 
 export const siteRoot = path.resolve(import.meta.dirname, '..', '..');
-const planFile = path.resolve(siteRoot, '..', 'plan', 'design_tokens.json');
 const localFile = path.join(siteRoot, 'design-tokens.json');
 
-export function loadTokens({ refreshCopy = false } = {}) {
-  if (fs.existsSync(planFile)) {
-    const raw = fs.readFileSync(planFile, 'utf8');
-    if (refreshCopy) {
-      const current = fs.existsSync(localFile) ? fs.readFileSync(localFile, 'utf8') : '';
-      if (current.replace(/\r\n/g, '\n') !== raw.replace(/\r\n/g, '\n')) fs.writeFileSync(localFile, raw.replace(/\r\n/g, '\n'));
-    }
-    return { tokens: JSON.parse(raw), source: 'plan/design_tokens.json' };
-  }
-  if (!fs.existsSync(localFile)) throw new Error('design-tokens.json not found (neither ../plan/design_tokens.json nor ./design-tokens.json)');
+export function loadTokens() {
+  if (!fs.existsSync(localFile)) throw new Error('design-tokens.json not found in the repository root');
   return { tokens: JSON.parse(fs.readFileSync(localFile, 'utf8')), source: 'design-tokens.json' };
 }

@@ -18,6 +18,11 @@
   overflow: hidden;
 }
 
+.box:focus-visible {
+  outline: var(--border-focus) solid var(--color-focus-ring);
+  outline-offset: var(--border-focus-offset);
+}
+
 .hero .box {
   height: 240px;
 }

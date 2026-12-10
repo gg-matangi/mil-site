@@ -1,0 +1,91 @@
+{
+  "note": "Cumulative layout shift when the web fonts arrive 1.2 s after navigation (fallback font painted first). Budget 0.1.",
+  "fontDelayMs": 1200,
+  "max": 0.0254,
+  "results": {
+    "/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/product/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/market-application/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/chemistries/": {
+      "360": 0,
+      "1280": 0.0002
+    },
+    "/industry/agrochemicals/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/industry/food-additives/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/chemistry/fatty-alcohol-ethoxylate/": {
+      "360": 0.0135,
+      "1280": 0
+    },
+    "/chemistry/resin/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/custom-synthesis/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/research-and-development/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/capability/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/environment/": {
+      "360": 0,
+      "1280": 0.0254
+    },
+    "/certificate/": {
+      "360": 0.0012,
+      "1280": 0.0007
+    },
+    "/about/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/careers/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/blog/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/blog/benefits-using-wetting-agents-pesticide-applications/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/contact/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/contact/thank-you/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/privacy-policy/": {
+      "360": 0,
+      "1280": 0
+    },
+    "/404.html": {
+      "360": 0,
+      "1280": 0
+    }
+  }
+}

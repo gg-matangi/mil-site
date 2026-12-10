@@ -32,7 +32,7 @@ export const CHARACTER = {
   lookAroundEveryMs: [20000, 30000] as const,
   /** Render loop drops to 'demand' after this long without pointer/tile activity. */
   idleAfterMs: { full: 12000, reduced: 6000 } as const,
-  /** Average frame time above this over the first 2 s switches the character off. */
+  /** Average frame time above this in any 2 s window switches the character off. */
   slowFrameMs: 50,
   slowWindowMs: 2000,
   dpr: { full: [1, 1.5] as [number, number], reduced: [1, 1.25] as [number, number] },

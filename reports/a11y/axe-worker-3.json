@@ -1,0 +1,16 @@
+[
+  {
+    "url": "/contact/",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "help": "Elements must only use permitted ARIA attributes",
+        "nodes": [
+          ".b71mVa_turnstile"
+        ]
+      }
+    ]
+  }
+]

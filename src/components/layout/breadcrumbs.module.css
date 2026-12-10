@@ -6,10 +6,12 @@
 }
 
 .list {
+  /* One line at every width: the current page is cut with an ellipsis when it does not fit (the h1
+     repeats it in full). A wrapping trail changed height when the web font arrived (layout shift). */
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: var(--space-1) var(--space-2);
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -17,13 +19,19 @@
 
 .item {
   display: inline-flex;
+  flex: none;
   align-items: center;
   gap: var(--space-2);
   min-width: 0;
   color: var(--color-ink-muted);
 }
 
+.item:last-child {
+  flex: 0 1 auto;
+}
+
 .item + .item::before {
+  flex: none;
   content: '›';
   color: var(--color-ink-muted);
 }
@@ -36,10 +44,11 @@
 }
 
 .current {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+  display: block;
+  min-width: 0;
   color: var(--color-ink);
   font-weight: 500;
-  overflow-wrap: anywhere;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }

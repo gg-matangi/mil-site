@@ -94,7 +94,7 @@
       "tileSymbol": { "size": "clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem)", "lineHeight": 1, "weight": 500, "family": "mono" },
       "tileNumber": { "size": "0.8125rem", "lineHeight": 1, "weight": 500, "family": "mono" }
     },
-    "measure": { "prose": "68ch", "narrow": "52ch" }
+    "measure": { "prose": "40.8em", "narrow": "31.2em" }
   },
   "space": {
     "0": "0", "1": "0.25rem", "2": "0.5rem", "3": "0.75rem", "4": "1rem", "5": "1.5rem", "6": "2rem", "7": "3rem", "8": "4rem", "9": "6rem", "10": "8rem"

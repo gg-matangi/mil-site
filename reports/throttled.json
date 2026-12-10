@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-10T06:22:20.164Z",
+  "conditions": "CPU 4x slower, Slow 4G (1.6 Mbps down, 750 kbps up, 150 ms latency), viewport 1280x1400 (character and tile board both on screen), web fonts blocked",
+  "lcp": {
+    "medianWith3dMs": 960,
+    "medianNo3dMs": 944,
+    "bestWith3dMs": 940,
+    "bestNo3dMs": 936,
+    "bestDifferenceMs": 4,
+    "runs": {
+      "with3d": [
+        {
+          "lcp": 940,
+          "tag": "H1"
+        },
+        {
+          "lcp": 1008,
+          "tag": "H1"
+        },
+        {
+          "lcp": 960,
+          "tag": "H1"
+        }
+      ],
+      "no3d": [
+        {
+          "lcp": 936,
+          "tag": "H1"
+        },
+        {
+          "lcp": 944,
+          "tag": "H1"
+        },
+        {
+          "lcp": 1012,
+          "tag": "H1"
+        }
+      ]
+    }
+  },
+  "renderer": "ANGLE (Intel, Intel(R) Graphics (0x00007D41) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "lcpElement": [
+    "H1"
+  ],
+  "characterStateAfterGuard": "full",
+  "interactions": {
+    "count": 12,
+    "maxDurationMs": 80,
+    "measuredWith": "3D running",
+    "events": [
+      {
+        "name": "keydown",
+        "duration": 32,
+        "inputDelay": 5,
+        "processing": 6,
+        "presentation": 21
+      },
+      {
+        "name": "keydown",
+        "duration": 56,
+        "inputDelay": 14,
+        "processing": 11,
+        "presentation": 31
+      },
+      {
+        "name": "keydown",
+        "duration": 56,
+        "inputDelay": 13,
+        "processing": 12,
+        "presentation": 31
+      },
+      {
+        "name": "keydown",
+        "duration": 40,
+        "inputDelay": 5,
+        "processing": 8,
+        "presentation": 27
+      },
+      {
+        "name": "keydown",
+        "duration": 40,
+        "inputDelay": 5,
+        "processing": 10,
+        "presentation": 26
+      },
+      {
+        "name": "keydown",
+        "duration": 56,
+        "inputDelay": 18,
+        "processing": 9,
+        "presentation": 29
+      },
+      {
+        "name": "keydown",
+        "duration": 56,
+        "inputDelay": 19,
+        "processing": 9,
+        "presentation": 28
+      },
+      {
+        "name": "keydown",
+        "duration": 48,
+        "inputDelay": 16,
+        "processing": 8,
+        "presentation": 24
+      },
+      {
+        "name": "keydown",
+        "duration": 64,
+        "inputDelay": 9,
+        "processing": 10,
+        "presentation": 45
+      },
+      {
+        "name": "keydown",
+        "duration": 32,
+        "inputDelay": 1,
+        "processing": 4,
+        "presentation": 28
+      },
+      {
+        "name": "click",
+        "duration": 80,
+        "inputDelay": 15,
+        "processing": 4,
+        "presentation": 61
+      },
+      {
+        "name": "keydown",
+        "duration": 56,
+        "inputDelay": 9,
+        "processing": 6,
+        "presentation": 41
+      }
+    ]
+  }
+}

@@ -84,8 +84,9 @@ export async function batterySaysOff(): Promise<boolean> {
 }
 
 /**
- * Runtime guard: measures real frame times for the first `windowMs` of rendering and reports
- * 'slow' when the average is above `slowFrameMs`. A single long gap (tab hidden, animation
+ * Runtime guard: measures real frame times in consecutive windows of `windowMs` for as long as the
+ * character renders, and reports 'slow' as soon as one window averages above `slowFrameMs`
+ * (the caller then switches the character off for good). A single long gap (tab hidden, animation
  * paused, canvas scrolled away and back) is a resume, not a slow frame, and is ignored.
  */
 export function createFrameBudget({ windowMs = 2000, slowFrameMs = 50, gapMs = 250 } = {}) {
@@ -93,12 +94,16 @@ export function createFrameBudget({ windowMs = 2000, slowFrameMs = 50, gapMs = 2
   let frames = 0;
   let verdict: 'measuring' | 'ok' | 'slow' = 'measuring';
   return {
-    /** Feed one frame duration in milliseconds; returns the verdict so far. */
+    /** Feed one frame duration in milliseconds; returns the verdict so far ('slow' is final). */
     sample(frameMs: number): 'measuring' | 'ok' | 'slow' {
-      if (verdict !== 'measuring' || frameMs >= gapMs) return verdict;
+      if (verdict === 'slow' || frameMs >= gapMs) return verdict;
       elapsed += frameMs;
       frames++;
-      if (elapsed >= windowMs) verdict = elapsed / frames > slowFrameMs ? 'slow' : 'ok';
+      if (elapsed >= windowMs) {
+        verdict = elapsed / frames > slowFrameMs ? 'slow' : 'ok';
+        elapsed = 0;
+        frames = 0;
+      }
       return verdict;
     },
     get verdict() {

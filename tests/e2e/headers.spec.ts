@@ -47,7 +47,7 @@ test('robots.txt and sitemap.xml are served; robots allows the site and points a
   expect(xml).not.toContain('thank-you');
 });
 
-test('no Content-Security-Policy violations on the main templates (form and 3D included)', async ({ page }) => {
+test('@3dperf no Content-Security-Policy violations on the main templates (form and 3D included)', async ({ page }) => {
   const log = collectConsole(page);
   const violations: string[] = [];
   await page.exposeFunction('__cspViolation', (v: string) => violations.push(v));

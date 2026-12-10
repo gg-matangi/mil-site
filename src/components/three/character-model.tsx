@@ -217,7 +217,7 @@ export function CharacterModel({
     frameloopRef.current = state.frameloop;
     mixerRef.current?.update(dt);
 
-    // Switch the character off on devices that cannot keep up (average > 50 ms over the first 2 s).
+    // Switch the character off on devices that cannot keep up (average > 50 ms in any 2 s window).
     if (perfGuard && !slowReported.current && state.frameloop === 'always') {
       budget.current ??= createFrameBudget({ windowMs: CHARACTER.slowWindowMs, slowFrameMs: CHARACTER.slowFrameMs });
       if (budget.current.sample(delta * 1000) === 'slow') {

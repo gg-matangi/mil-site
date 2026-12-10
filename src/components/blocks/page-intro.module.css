@@ -41,7 +41,7 @@
 }
 
 .title {
-  max-width: 22ch;
+  max-width: 13.2em; /* 22 characters */
 }
 
 .subtitle {

@@ -92,3 +92,8 @@ html[data-accent-active] .rule-heading::after {
     background: CanvasText;
   }
 }
+
+/* Icons keep their size when the text beside them wraps (they were squeezed in narrow flex rows). */
+.icon {
+  flex: none;
+}

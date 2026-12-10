@@ -1,7 +1,107 @@
 [
   {
-    "url": "/",
+    "url": "/capability/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/environment/",
     "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/environment/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/certificate/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/certificate/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/about/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/about/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/careers/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/careers/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/blog/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/blog/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/blog/benefits-using-wetting-agents-pesticide-applications/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/blog/benefits-using-wetting-agents-pesticide-applications/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/contact/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/contact/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/contact/thank-you/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/contact/thank-you/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/privacy-policy/",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/privacy-policy/",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "url": "/404.html",
+    "width": 360,
+    "violations": []
+  },
+  {
+    "url": "/404.html",
+    "width": 1440,
     "violations": []
   }
 ]

@@ -18,7 +18,9 @@ import '@/styles/base.css';
 import '@/styles/utilities.css';
 
 // IBM Plex, self-hosted and unmodified (SIL OFL 1.1, see LICENSES.md). The variable Sans file is
-// preloaded; Mono (tile symbols, numbers) is not. Size-adjusted fallbacks avoid layout shift.
+// preloaded; Mono (tile symbols, numbers) is not. The size-adjusted fallback faces ("Plex Sans
+// Fallback", regular and bold) are declared in src/styles/base.css so that text keeps its line
+// breaks when the web font replaces the fallback.
 const ibmPlexSans = localFont({
   src: '../assets/fonts/ibm-plex-sans-latin-wght-normal.woff2',
   variable: '--font-plex-sans',
@@ -26,8 +28,8 @@ const ibmPlexSans = localFont({
   style: 'normal',
   display: 'swap',
   preload: true,
-  fallback: ['system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
-  adjustFontFallback: 'Arial',
+  fallback: ['Plex Sans Fallback', 'system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
+  adjustFontFallback: false,
 });
 
 const ibmPlexMono = localFont({

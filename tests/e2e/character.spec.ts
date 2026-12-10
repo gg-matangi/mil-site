@@ -29,7 +29,8 @@ const distance = (a: string, b: string) => {
   return Math.hypot(x[0]! - y[0]!, x[1]! - y[1]!, x[2]! - y[2]!);
 };
 
-test.describe('3D character (production build)', () => {
+// @3dperf: tests that need the running character execute one at a time (see playwright.config.ts).
+test.describe('@3dperf 3D character (production build)', () => {
   test('loads after idle: data-3d="full", one decorative canvas, stage size unchanged, no console errors', async ({ page }) => {
     const log = collectConsole(page);
     await capableDevice(page);
@@ -97,11 +98,13 @@ test.describe('3D character (production build)', () => {
   });
 });
 
-test.describe('3D character with test hooks @hooks', () => {
+test.describe('3D character with test hooks @hooks3d', () => {
   test('intro then idle, session flag, head tint follows the focused tile, pause stops frames', async ({ page }) => {
     const log = collectConsole(page);
     await capableDevice(page);
-    await page.setViewportSize({ width: 1280, height: 900 });
+    // Tall viewport: stage and tile board are on screen together, so focusing a tile does not scroll
+    // the character out of view (it pauses, by design, when it is off screen).
+    await page.setViewportSize({ width: 1280, height: 1400 });
     await page.goto(HOME_3D);
     await wake(page);
     const figure = page.locator(stage);
